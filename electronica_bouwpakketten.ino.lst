@@ -1,0 +1,2247 @@
+
+/home/freeth/.var/app/cc.arduino.IDE2/cache/arduino/sketches/E0AA37BAC2A552BDEE7072F9ECC79E5E/electronica_bouwpakketten.ino.elf:     file format elf32-avr
+
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+__vectors():
+   0:	1e c0       	rjmp	.+60     	; 0x3e <__ctors_end>
+   2:	42 c0       	rjmp	.+132    	; 0x88 <__bad_interrupt>
+   4:	41 c0       	rjmp	.+130    	; 0x88 <__bad_interrupt>
+   6:	40 c0       	rjmp	.+128    	; 0x88 <__bad_interrupt>
+   8:	3f c0       	rjmp	.+126    	; 0x88 <__bad_interrupt>
+   a:	03 c1       	rjmp	.+518    	; 0x212 <__vector_5>
+   c:	3d c0       	rjmp	.+122    	; 0x88 <__bad_interrupt>
+   e:	3c c0       	rjmp	.+120    	; 0x88 <__bad_interrupt>
+  10:	3b c0       	rjmp	.+118    	; 0x88 <__bad_interrupt>
+  12:	3a c0       	rjmp	.+116    	; 0x88 <__bad_interrupt>
+  14:	39 c0       	rjmp	.+114    	; 0x88 <__bad_interrupt>
+  16:	38 c0       	rjmp	.+112    	; 0x88 <__bad_interrupt>
+  18:	37 c0       	rjmp	.+110    	; 0x88 <__bad_interrupt>
+  1a:	36 c0       	rjmp	.+108    	; 0x88 <__bad_interrupt>
+  1c:	35 c0       	rjmp	.+106    	; 0x88 <__bad_interrupt>
+
+0000001e <__trampolines_end>:
+__trampolines_start():
+  1e:	00 00       	nop
+  20:	00 00       	nop
+  22:	37 00       	.word	0x0037	; ????
+
+00000024 <port_to_output_PGM>:
+  24:	00 00 00 00 38 00                                   ....8.
+
+0000002a <digital_pin_to_port_PGM>:
+  2a:	02 02 02 02 02 02                                   ......
+
+00000030 <digital_pin_to_bit_mask_PGM>:
+  30:	01 02 04 08 10 20                                   ..... 
+
+00000036 <digital_pin_to_timer_PGM>:
+  36:	01 02 00 00 04 00                                   ......
+
+0000003c <__ctors_start>:
+__ctors_start():
+  3c:	50 03       	mulsu	r21, r16
+
+0000003e <__ctors_end>:
+__dtors_end():
+  3e:	11 24       	eor	r1, r1
+  40:	1f be       	out	0x3f, r1	; 63
+  42:	cf e5       	ldi	r28, 0x5F	; 95
+  44:	d2 e0       	ldi	r29, 0x02	; 2
+  46:	de bf       	out	0x3e, r29	; 62
+  48:	cd bf       	out	0x3d, r28	; 61
+
+0000004a <__do_copy_data>:
+__do_copy_data():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2409
+  4a:	11 e0       	ldi	r17, 0x01	; 1
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2410
+  4c:	a0 e6       	ldi	r26, 0x60	; 96
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2411
+  4e:	b0 e0       	ldi	r27, 0x00	; 0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2412
+  50:	e4 e7       	ldi	r30, 0x74	; 116
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2413
+  52:	f9 e0       	ldi	r31, 0x09	; 9
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2414
+  54:	02 c0       	rjmp	.+4      	; 0x5a <__do_copy_data+0x10>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2417
+  56:	05 90       	lpm	r0, Z+
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2422
+  58:	0d 92       	st	X+, r0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2424
+  5a:	a2 33       	cpi	r26, 0x32	; 50
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2425
+  5c:	b1 07       	cpc	r27, r17
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2426
+  5e:	d9 f7       	brne	.-10     	; 0x56 <__do_copy_data+0xc>
+
+00000060 <__do_clear_bss>:
+__do_clear_bss():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2441
+  60:	21 e0       	ldi	r18, 0x01	; 1
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2442
+  62:	a2 e3       	ldi	r26, 0x32	; 50
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2443
+  64:	b1 e0       	ldi	r27, 0x01	; 1
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2444
+  66:	01 c0       	rjmp	.+2      	; 0x6a <.do_clear_bss_start>
+
+00000068 <.do_clear_bss_loop>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2446
+  68:	1d 92       	st	X+, r1
+
+0000006a <.do_clear_bss_start>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2448
+  6a:	ad 33       	cpi	r26, 0x3D	; 61
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2449
+  6c:	b2 07       	cpc	r27, r18
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2450
+  6e:	e1 f7       	brne	.-8      	; 0x68 <.do_clear_bss_loop>
+
+00000070 <__do_global_ctors>:
+__do_global_ctors():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2466
+  70:	10 e0       	ldi	r17, 0x00	; 0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2467
+  72:	cf e1       	ldi	r28, 0x1F	; 31
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2468
+  74:	d0 e0       	ldi	r29, 0x00	; 0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2472
+  76:	03 c0       	rjmp	.+6      	; 0x7e <__do_global_ctors+0xe>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2474
+  78:	21 97       	sbiw	r28, 0x01	; 1
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2480
+  7a:	fe 01       	movw	r30, r28
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2481
+  7c:	73 d4       	rcall	.+2278   	; 0x964 <__tablejump2__>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2483
+  7e:	ce 31       	cpi	r28, 0x1E	; 30
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2484
+  80:	d1 07       	cpc	r29, r17
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2489
+  82:	d1 f7       	brne	.-12     	; 0x78 <__do_global_ctors+0x8>
+  84:	10 d1       	rcall	.+544    	; 0x2a6 <main>
+  86:	74 c4       	rjmp	.+2280   	; 0x970 <_exit>
+
+00000088 <__bad_interrupt>:
+__vector_1():
+  88:	bb cf       	rjmp	.-138    	; 0x0 <__vectors>
+
+0000008a <digitalWrite.constprop.1>:
+digitalWrite.constprop.1():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:138
+}
+
+void digitalWrite(uint8_t pin, uint8_t val)
+{
+  if (pin&128) {pin=analogInputToDigitalPin((pin&127));}
+  uint8_t timer = digitalPinToTimer(pin);
+  8a:	90 e0       	ldi	r25, 0x00	; 0
+  8c:	fc 01       	movw	r30, r24
+  8e:	ea 5c       	subi	r30, 0xCA	; 202
+  90:	ff 4f       	sbci	r31, 0xFF	; 255
+  92:	24 91       	lpm	r18, Z
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:139
+  uint8_t bit = digitalPinToBitMask(pin);
+  94:	fc 01       	movw	r30, r24
+  96:	e0 5d       	subi	r30, 0xD0	; 208
+  98:	ff 4f       	sbci	r31, 0xFF	; 255
+  9a:	34 91       	lpm	r19, Z
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:140
+  uint8_t port = digitalPinToPort(pin);
+  9c:	fc 01       	movw	r30, r24
+  9e:	e6 5d       	subi	r30, 0xD6	; 214
+  a0:	ff 4f       	sbci	r31, 0xFF	; 255
+  a2:	e4 91       	lpm	r30, Z
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:143
+  volatile uint8_t *out;
+
+  if (port == NOT_A_PIN) return;
+  a4:	ee 23       	and	r30, r30
+  a6:	a1 f0       	breq	.+40     	; 0xd0 <digitalWrite.constprop.1+0x46>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:147
+
+  // If the pin that support PWM output, we need to turn it off
+  // before doing a digital write.
+  if (timer != NOT_ON_TIMER) turnOffPWM(timer);
+  a8:	22 23       	and	r18, r18
+  aa:	29 f0       	breq	.+10     	; 0xb6 <digitalWrite.constprop.1+0x2c>
+turnOffPWM():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:67
+}
+
+static void turnOffPWM(uint8_t timer)
+{
+  #if defined(TCCR0A) && defined(COM0A1)
+  if( timer == TIMER0A){
+  ac:	21 30       	cpi	r18, 0x01	; 1
+  ae:	89 f4       	brne	.+34     	; 0xd2 <digitalWrite.constprop.1+0x48>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:68
+    cbi(TCCR0A, COM0A1);
+  b0:	8a b5       	in	r24, 0x2a	; 42
+  b2:	8f 77       	andi	r24, 0x7F	; 127
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:75
+  } else
+  #endif
+
+  #if defined(TCCR0A) && defined(COM0B1)
+  if( timer == TIMER0B){
+    cbi(TCCR0A, COM0B1);
+  b4:	8a bd       	out	0x2a, r24	; 42
+digitalWrite.constprop.1():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:149
+
+  // If the pin that support PWM output, we need to turn it off
+  // before doing a digital write.
+  if (timer != NOT_ON_TIMER) turnOffPWM(timer);
+
+  out = portOutputRegister(port);
+  b6:	f0 e0       	ldi	r31, 0x00	; 0
+  b8:	ee 0f       	add	r30, r30
+  ba:	ff 1f       	adc	r31, r31
+  bc:	ec 5d       	subi	r30, 0xDC	; 220
+  be:	ff 4f       	sbci	r31, 0xFF	; 255
+  c0:	a5 91       	lpm	r26, Z+
+  c2:	b4 91       	lpm	r27, Z
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:157
+    uint8_t oldSREG = SREG;
+    cli();
+    *out &= ~bit;
+    SREG = oldSREG;
+  } else {
+    uint8_t oldSREG = SREG;
+  c4:	8f b7       	in	r24, 0x3f	; 63
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:158
+    cli();
+  c6:	f8 94       	cli
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:159
+    *out |= bit;
+  c8:	ec 91       	ld	r30, X
+  ca:	e3 2b       	or	r30, r19
+  cc:	ec 93       	st	X, r30
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:160
+    SREG = oldSREG;
+  ce:	8f bf       	out	0x3f, r24	; 63
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:162
+  }
+}
+  d0:	08 95       	ret
+turnOffPWM():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:74
+    //cbi(TCCR0A, COM0A0);
+  } else
+  #endif
+
+  #if defined(TCCR0A) && defined(COM0B1)
+  if( timer == TIMER0B){
+  d2:	22 30       	cpi	r18, 0x02	; 2
+  d4:	19 f4       	brne	.+6      	; 0xdc <digitalWrite.constprop.1+0x52>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:75
+    cbi(TCCR0A, COM0B1);
+  d6:	8a b5       	in	r24, 0x2a	; 42
+  d8:	8f 7d       	andi	r24, 0xDF	; 223
+  da:	ec cf       	rjmp	.-40     	; 0xb4 <digitalWrite.constprop.1+0x2a>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:106
+    cbi(TCCR1C,COM1D0);
+    //cbi(TCCR1A,PWM1D);
+  } else
+    #endif
+  #if defined(TCCR1) && defined(COM1A1)
+  if(timer == TIMER1A){
+  dc:	23 30       	cpi	r18, 0x03	; 3
+  de:	21 f4       	brne	.+8      	; 0xe8 <digitalWrite.constprop.1+0x5e>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:107
+    cbi(TCCR1, COM1A1);
+  e0:	80 b7       	in	r24, 0x30	; 48
+  e2:	8f 7d       	andi	r24, 0xDF	; 223
+  e4:	80 bf       	out	0x30, r24	; 48
+  e6:	e7 cf       	rjmp	.-50     	; 0xb6 <digitalWrite.constprop.1+0x2c>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:120
+    //cbi(TCCR1A, COM1B0);
+  } else
+  #endif
+
+  #if defined(TCCR1) && defined(COM1B1)
+  if( timer == TIMER1B){
+  e8:	24 30       	cpi	r18, 0x04	; 4
+  ea:	29 f7       	brne	.-54     	; 0xb6 <digitalWrite.constprop.1+0x2c>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:121
+    cbi(GTCCR, COM1B1);
+  ec:	8c b5       	in	r24, 0x2c	; 44
+  ee:	8f 7d       	andi	r24, 0xDF	; 223
+  f0:	8c bd       	out	0x2c, r24	; 44
+  f2:	e1 cf       	rjmp	.-62     	; 0xb6 <digitalWrite.constprop.1+0x2c>
+
+000000f4 <pinMode>:
+pinMode():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:33
+#define ARDUINO_MAIN
+#include "wiring_private.h"
+#include "pins_arduino.h"
+
+void pinMode(uint8_t pin, uint8_t mode)
+{
+  f4:	cf 93       	push	r28
+  f6:	df 93       	push	r29
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:35
+  if (pin&128) {pin=analogInputToDigitalPin((pin&127));}
+  uint8_t bit = digitalPinToBitMask(pin);
+  f8:	90 e0       	ldi	r25, 0x00	; 0
+  fa:	fc 01       	movw	r30, r24
+  fc:	e0 5d       	subi	r30, 0xD0	; 208
+  fe:	ff 4f       	sbci	r31, 0xFF	; 255
+ 100:	24 91       	lpm	r18, Z
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:36
+  uint8_t port = digitalPinToPort(pin);
+ 102:	86 5d       	subi	r24, 0xD6	; 214
+ 104:	9f 4f       	sbci	r25, 0xFF	; 255
+ 106:	fc 01       	movw	r30, r24
+ 108:	84 91       	lpm	r24, Z
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:39
+  volatile uint8_t *reg, *out;
+
+  if (port == NOT_A_PIN) return;
+ 10a:	88 23       	and	r24, r24
+ 10c:	d1 f0       	breq	.+52     	; 0x142 <pinMode+0x4e>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:41
+
+  reg = portModeRegister(port);
+ 10e:	90 e0       	ldi	r25, 0x00	; 0
+ 110:	88 0f       	add	r24, r24
+ 112:	99 1f       	adc	r25, r25
+ 114:	fc 01       	movw	r30, r24
+ 116:	e2 5e       	subi	r30, 0xE2	; 226
+ 118:	ff 4f       	sbci	r31, 0xFF	; 255
+ 11a:	a5 91       	lpm	r26, Z+
+ 11c:	b4 91       	lpm	r27, Z
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:42
+  out = portOutputRegister(port);
+ 11e:	fc 01       	movw	r30, r24
+ 120:	ec 5d       	subi	r30, 0xDC	; 220
+ 122:	ff 4f       	sbci	r31, 0xFF	; 255
+ 124:	c5 91       	lpm	r28, Z+
+ 126:	d4 91       	lpm	r29, Z
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:44
+
+  if (mode == INPUT) {
+ 128:	61 11       	cpse	r22, r1
+ 12a:	0e c0       	rjmp	.+28     	; 0x148 <pinMode+0x54>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:45
+    uint8_t oldSREG = SREG;
+ 12c:	9f b7       	in	r25, 0x3f	; 63
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:46
+                cli();
+ 12e:	f8 94       	cli
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:47
+    *reg &= ~bit;
+ 130:	8c 91       	ld	r24, X
+ 132:	e2 2f       	mov	r30, r18
+ 134:	e0 95       	com	r30
+ 136:	8e 23       	and	r24, r30
+ 138:	8c 93       	st	X, r24
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:48
+    *out &= ~bit;
+ 13a:	28 81       	ld	r18, Y
+ 13c:	e2 23       	and	r30, r18
+ 13e:	e8 83       	st	Y, r30
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:49
+    SREG = oldSREG;
+ 140:	9f bf       	out	0x3f, r25	; 63
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:62
+    uint8_t oldSREG = SREG;
+                cli();
+    *reg |= bit;
+    SREG = oldSREG;
+  }
+}
+ 142:	df 91       	pop	r29
+ 144:	cf 91       	pop	r28
+ 146:	08 95       	ret
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:57
+                cli();
+    *reg &= ~bit;
+    *out |= bit;
+    SREG = oldSREG;
+  } else {
+    uint8_t oldSREG = SREG;
+ 148:	8f b7       	in	r24, 0x3f	; 63
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:58
+                cli();
+ 14a:	f8 94       	cli
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:59
+    *reg |= bit;
+ 14c:	ec 91       	ld	r30, X
+ 14e:	e2 2b       	or	r30, r18
+ 150:	ec 93       	st	X, r30
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring_digital.c:60
+    SREG = oldSREG;
+ 152:	8f bf       	out	0x3f, r24	; 63
+ 154:	f6 cf       	rjmp	.-20     	; 0x142 <pinMode+0x4e>
+
+00000156 <micros>:
+micros():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:181
+  }
+
+  unsigned long micros()
+  {
+    unsigned long m;
+    uint8_t oldSREG = SREG, t;
+ 156:	3f b7       	in	r19, 0x3f	; 63
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:183
+
+    cli();
+ 158:	f8 94       	cli
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:184
+    m = millis_timer_overflow_count;
+ 15a:	80 91 39 01 	lds	r24, 0x0139	; 0x800139 <millis_timer_overflow_count>
+ 15e:	90 91 3a 01 	lds	r25, 0x013A	; 0x80013a <millis_timer_overflow_count+0x1>
+ 162:	a0 91 3b 01 	lds	r26, 0x013B	; 0x80013b <millis_timer_overflow_count+0x2>
+ 166:	b0 91 3c 01 	lds	r27, 0x013C	; 0x80013c <millis_timer_overflow_count+0x3>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:186
+  #if defined(TCNT0) && (TIMER_TO_USE_FOR_MILLIS == 0) && !defined(TCW0)
+    t = TCNT0;
+ 16a:	22 b7       	in	r18, 0x32	; 50
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:201
+
+  #if defined(TIFR0) && (TIMER_TO_USE_FOR_MILLIS == 0)
+    if ((TIFR0 & _BV(TOV0)) && (t < 255))
+      m++;
+  #elif defined(TIFR) && (TIMER_TO_USE_FOR_MILLIS == 0)
+    if ((TIFR & _BV(TOV0)) && (t < 255))
+ 16c:	08 b6       	in	r0, 0x38	; 56
+ 16e:	01 fe       	sbrs	r0, 1
+ 170:	05 c0       	rjmp	.+10     	; 0x17c <micros+0x26>
+ 172:	2f 3f       	cpi	r18, 0xFF	; 255
+ 174:	19 f0       	breq	.+6      	; 0x17c <micros+0x26>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:202
+      m++;
+ 176:	01 96       	adiw	r24, 0x01	; 1
+ 178:	a1 1d       	adc	r26, r1
+ 17a:	b1 1d       	adc	r27, r1
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:211
+  #elif defined(TIFR) && (TIMER_TO_USE_FOR_MILLIS == 1)
+    if ((TIFR & _BV(TOV1)) && (t < 255))
+      m++;
+  #endif
+
+    SREG = oldSREG;
+ 17c:	3f bf       	out	0x3f, r19	; 63
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:218
+
+  #if F_CPU < 1000000L
+    return ((m << 8) + t) * MillisTimer_Prescale_Value * (1000000L/F_CPU);
+  #else
+    #if (MillisTimer_Prescale_Value % clockCyclesPerMicrosecond() == 0 && (F_CPU % 1000000 == 0 )) // Can we just do it the naive way? If so great!
+      return ((m << 8) + t) * (MillisTimer_Prescale_Value / clockCyclesPerMicrosecond());
+ 17e:	ba 2f       	mov	r27, r26
+ 180:	a9 2f       	mov	r26, r25
+ 182:	98 2f       	mov	r25, r24
+ 184:	88 27       	eor	r24, r24
+ 186:	bc 01       	movw	r22, r24
+ 188:	cd 01       	movw	r24, r26
+ 18a:	62 0f       	add	r22, r18
+ 18c:	71 1d       	adc	r23, r1
+ 18e:	81 1d       	adc	r24, r1
+ 190:	91 1d       	adc	r25, r1
+ 192:	43 e0       	ldi	r20, 0x03	; 3
+ 194:	66 0f       	add	r22, r22
+ 196:	77 1f       	adc	r23, r23
+ 198:	88 1f       	adc	r24, r24
+ 19a:	99 1f       	adc	r25, r25
+ 19c:	4a 95       	dec	r20
+ 19e:	d1 f7       	brne	.-12     	; 0x194 <micros+0x3e>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:266
+      //the high part gets divided by cCPuS then multiplied by the prescaler. Then take the low 8 bits plus the high part modulo-cCPuS to correct for the division, then multiply that by the prescaler value first before dividing by cCPuS, and finally add the two together.
+      //return ((m << 8 )/clockCyclesPerMicrosecond()* MillisTimer_Prescale_Value) + ((t+(((m<<8)%clockCyclesPerMicrosecond())) * MillisTimer_Prescale_Value / clockCyclesPerMicrosecond()));
+      return ((m << 8 )/clockCyclesPerMicrosecond()* MillisTimer_Prescale_Value) + (t * MillisTimer_Prescale_Value / clockCyclesPerMicrosecond());
+    #endif
+  #endif
+  }
+ 1a0:	08 95       	ret
+
+000001a2 <delay>:
+delay():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:276
+    // Empty
+  }
+  void yield(void) __attribute__ ((weak, alias("__empty")));
+
+  void delay(unsigned long ms)
+  {
+ 1a2:	cf 92       	push	r12
+ 1a4:	df 92       	push	r13
+ 1a6:	ef 92       	push	r14
+ 1a8:	ff 92       	push	r15
+ 1aa:	cf 93       	push	r28
+ 1ac:	df 93       	push	r29
+ 1ae:	6b 01       	movw	r12, r22
+ 1b0:	7c 01       	movw	r14, r24
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:278
+    #if (F_CPU>=1000000L)
+    uint16_t start = (uint16_t)micros();
+ 1b2:	d1 df       	rcall	.-94     	; 0x156 <micros>
+ 1b4:	eb 01       	movw	r28, r22
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:280
+
+    while (ms > 0) {
+ 1b6:	c1 14       	cp	r12, r1
+ 1b8:	d1 04       	cpc	r13, r1
+ 1ba:	e1 04       	cpc	r14, r1
+ 1bc:	f1 04       	cpc	r15, r1
+ 1be:	41 f4       	brne	.+16     	; 0x1d0 <delay+0x2e>
+ 1c0:	12 c0       	rjmp	.+36     	; 0x1e6 <delay+0x44>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:283
+      yield();
+      while (((uint16_t)micros() - start) >= 1000 && ms) {
+        ms--;
+ 1c2:	81 e0       	ldi	r24, 0x01	; 1
+ 1c4:	c8 1a       	sub	r12, r24
+ 1c6:	d1 08       	sbc	r13, r1
+ 1c8:	e1 08       	sbc	r14, r1
+ 1ca:	f1 08       	sbc	r15, r1
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:284
+        start += 1000;
+ 1cc:	c8 51       	subi	r28, 0x18	; 24
+ 1ce:	dc 4f       	sbci	r29, 0xFC	; 252
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:282
+    #if (F_CPU>=1000000L)
+    uint16_t start = (uint16_t)micros();
+
+    while (ms > 0) {
+      yield();
+      while (((uint16_t)micros() - start) >= 1000 && ms) {
+ 1d0:	c2 df       	rcall	.-124    	; 0x156 <micros>
+ 1d2:	6c 1b       	sub	r22, r28
+ 1d4:	7d 0b       	sbc	r23, r29
+ 1d6:	68 3e       	cpi	r22, 0xE8	; 232
+ 1d8:	73 40       	sbci	r23, 0x03	; 3
+ 1da:	68 f3       	brcs	.-38     	; 0x1b6 <delay+0x14>
+ 1dc:	c1 14       	cp	r12, r1
+ 1de:	d1 04       	cpc	r13, r1
+ 1e0:	e1 04       	cpc	r14, r1
+ 1e2:	f1 04       	cpc	r15, r1
+ 1e4:	71 f7       	brne	.-36     	; 0x1c2 <delay+0x20>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:292
+    #else
+    uint32_t start = millis();
+    while((millis() - start) < ms)  /* NOP */yield();
+    return;
+    #endif
+  }
+ 1e6:	df 91       	pop	r29
+ 1e8:	cf 91       	pop	r28
+ 1ea:	ff 90       	pop	r15
+ 1ec:	ef 90       	pop	r14
+ 1ee:	df 90       	pop	r13
+ 1f0:	cf 90       	pop	r12
+ 1f2:	08 95       	ret
+
+000001f4 <set_all_pins_as_input()>:
+_Z21set_all_pins_as_inputv():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:516
+      }
+  }
+  arr->size = size;
+}
+void set_all_pins_as_input() {
+  pinMode(PB0, INPUT);
+ 1f4:	60 e0       	ldi	r22, 0x00	; 0
+ 1f6:	80 e0       	ldi	r24, 0x00	; 0
+ 1f8:	7d df       	rcall	.-262    	; 0xf4 <pinMode>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:517
+  pinMode(PB1, INPUT);
+ 1fa:	60 e0       	ldi	r22, 0x00	; 0
+ 1fc:	81 e0       	ldi	r24, 0x01	; 1
+ 1fe:	7a df       	rcall	.-268    	; 0xf4 <pinMode>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:518
+  pinMode(PB2, INPUT);
+ 200:	60 e0       	ldi	r22, 0x00	; 0
+ 202:	82 e0       	ldi	r24, 0x02	; 2
+ 204:	77 df       	rcall	.-274    	; 0xf4 <pinMode>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:519
+  pinMode(PB3, INPUT);
+ 206:	60 e0       	ldi	r22, 0x00	; 0
+ 208:	83 e0       	ldi	r24, 0x03	; 3
+ 20a:	74 df       	rcall	.-280    	; 0xf4 <pinMode>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:520
+  pinMode(PB4, INPUT);
+ 20c:	60 e0       	ldi	r22, 0x00	; 0
+ 20e:	84 e0       	ldi	r24, 0x04	; 4
+ 210:	71 cf       	rjmp	.-286    	; 0xf4 <pinMode>
+
+00000212 <__vector_5>:
+__vector_5():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:139
+      #error "cannot find Millis() timer overflow vector"
+    #endif
+  #else
+    #error "Millis() timer not defined!"
+  #endif
+  {
+ 212:	1f 92       	push	r1
+ 214:	0f 92       	push	r0
+ 216:	0f b6       	in	r0, 0x3f	; 63
+ 218:	0f 92       	push	r0
+ 21a:	11 24       	eor	r1, r1
+ 21c:	2f 93       	push	r18
+ 21e:	3f 93       	push	r19
+ 220:	8f 93       	push	r24
+ 222:	9f 93       	push	r25
+ 224:	af 93       	push	r26
+ 226:	bf 93       	push	r27
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:142
+    // copy these to local variables so they can be stored in registers
+    // (volatile variables must be read from memory on every access)
+    unsigned long m = millis_timer_millis;
+ 228:	80 91 35 01 	lds	r24, 0x0135	; 0x800135 <millis_timer_millis>
+ 22c:	90 91 36 01 	lds	r25, 0x0136	; 0x800136 <millis_timer_millis+0x1>
+ 230:	a0 91 37 01 	lds	r26, 0x0137	; 0x800137 <millis_timer_millis+0x2>
+ 234:	b0 91 38 01 	lds	r27, 0x0138	; 0x800138 <millis_timer_millis+0x3>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:143
+    unsigned char f = millis_timer_fract;
+ 238:	30 91 34 01 	lds	r19, 0x0134	; 0x800134 <millis_timer_fract>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:145
+
+    f += FRACT_INC;
+ 23c:	26 e0       	ldi	r18, 0x06	; 6
+ 23e:	23 0f       	add	r18, r19
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:147
+
+    if (f >= FRACT_MAX)
+ 240:	2d 37       	cpi	r18, 0x7D	; 125
+ 242:	68 f1       	brcs	.+90     	; 0x29e <__stack+0x3f>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:149
+    {
+      f -= FRACT_MAX;
+ 244:	29 e8       	ldi	r18, 0x89	; 137
+ 246:	23 0f       	add	r18, r19
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:151
+    m += 1;
+      m += MILLIS_INC;
+ 248:	03 96       	adiw	r24, 0x03	; 3
+ 24a:	a1 1d       	adc	r26, r1
+ 24c:	b1 1d       	adc	r27, r1
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:158
+    else
+    {
+      m += MILLIS_INC;
+    }
+
+    millis_timer_fract = f;
+ 24e:	20 93 34 01 	sts	0x0134, r18	; 0x800134 <millis_timer_fract>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:159
+    millis_timer_millis = m;
+ 252:	80 93 35 01 	sts	0x0135, r24	; 0x800135 <millis_timer_millis>
+ 256:	90 93 36 01 	sts	0x0136, r25	; 0x800136 <millis_timer_millis+0x1>
+ 25a:	a0 93 37 01 	sts	0x0137, r26	; 0x800137 <millis_timer_millis+0x2>
+ 25e:	b0 93 38 01 	sts	0x0138, r27	; 0x800138 <millis_timer_millis+0x3>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:160
+    millis_timer_overflow_count++;
+ 262:	80 91 39 01 	lds	r24, 0x0139	; 0x800139 <millis_timer_overflow_count>
+ 266:	90 91 3a 01 	lds	r25, 0x013A	; 0x80013a <millis_timer_overflow_count+0x1>
+ 26a:	a0 91 3b 01 	lds	r26, 0x013B	; 0x80013b <millis_timer_overflow_count+0x2>
+ 26e:	b0 91 3c 01 	lds	r27, 0x013C	; 0x80013c <millis_timer_overflow_count+0x3>
+ 272:	01 96       	adiw	r24, 0x01	; 1
+ 274:	a1 1d       	adc	r26, r1
+ 276:	b1 1d       	adc	r27, r1
+ 278:	80 93 39 01 	sts	0x0139, r24	; 0x800139 <millis_timer_overflow_count>
+ 27c:	90 93 3a 01 	sts	0x013A, r25	; 0x80013a <millis_timer_overflow_count+0x1>
+ 280:	a0 93 3b 01 	sts	0x013B, r26	; 0x80013b <millis_timer_overflow_count+0x2>
+ 284:	b0 93 3c 01 	sts	0x013C, r27	; 0x80013c <millis_timer_overflow_count+0x3>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:162
+
+  }
+ 288:	bf 91       	pop	r27
+ 28a:	af 91       	pop	r26
+ 28c:	9f 91       	pop	r25
+ 28e:	8f 91       	pop	r24
+ 290:	3f 91       	pop	r19
+ 292:	2f 91       	pop	r18
+ 294:	0f 90       	pop	r0
+ 296:	0f be       	out	0x3f, r0	; 63
+ 298:	0f 90       	pop	r0
+ 29a:	1f 90       	pop	r1
+ 29c:	18 95       	reti
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:155
+    m += 1;
+      m += MILLIS_INC;
+    }
+    else
+    {
+      m += MILLIS_INC;
+ 29e:	02 96       	adiw	r24, 0x02	; 2
+ 2a0:	a1 1d       	adc	r26, r1
+ 2a2:	b1 1d       	adc	r27, r1
+ 2a4:	d4 cf       	rjmp	.-88     	; 0x24e <__vector_5+0x3c>
+
+000002a6 <main>:
+main():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/main.cpp:4
+#include <Arduino.h>
+
+int main(void)
+{
+ 2a6:	cf 93       	push	r28
+ 2a8:	df 93       	push	r29
+ 2aa:	cd b7       	in	r28, 0x3d	; 61
+ 2ac:	de b7       	in	r29, 0x3e	; 62
+ 2ae:	a5 97       	sbiw	r28, 0x25	; 37
+ 2b0:	0f b6       	in	r0, 0x3f	; 63
+ 2b2:	f8 94       	cli
+ 2b4:	de bf       	out	0x3e, r29	; 62
+ 2b6:	0f be       	out	0x3f, r0	; 63
+ 2b8:	cd bf       	out	0x3d, r28	; 61
+init():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:904
+  */
+
+  // Use the Millis Timer for fast PWM (unless it doesn't have an output).
+  #if (TIMER_TO_USE_FOR_MILLIS == 0)
+    #if defined(WGM01) // if Timer0 has PWM
+      TCCR0A = (1<<WGM01) | (1<<WGM00);
+ 2ba:	83 e0       	ldi	r24, 0x03	; 3
+ 2bc:	8a bd       	out	0x2a, r24	; 42
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:907
+    #endif
+    #if defined(TCCR0B) //The x61 has a wacky Timer0!
+      TCCR0B = (MillisTimer_Prescale_Index << CS00);
+ 2be:	83 bf       	out	0x33, r24	; 51
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:928
+    TCCR1A = 1<<WGM10;
+    TCCR1B = (1<<WGM12) | (MillisTimer_Prescale_Index << CS10);
+  #endif
+
+  // this needs to be called before setup() or some functions won't work there
+  sei();
+ 2c0:	78 94       	sei
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:933
+
+  #ifndef DISABLEMILLIS
+    // Enable the overflow interrupt (this is the basic system tic-toc for millis)
+    #if defined(TIMSK) && defined(TOIE0) && (TIMER_TO_USE_FOR_MILLIS == 0)
+      sbi(TIMSK, TOIE0);
+ 2c2:	89 b7       	in	r24, 0x39	; 57
+ 2c4:	82 60       	ori	r24, 0x02	; 2
+ 2c6:	89 bf       	out	0x39, r24	; 57
+initToneTimerInternal():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:594
+    #elif defined(__AVR_ATtiny43__)
+      TCCR1A = 3; //WGM 10=1, WGM11=1
+      TCCR1B = 3; //prescaler of 64
+    #elif (TIMER_TO_USE_FOR_TONE == 1) && defined(TCCR1) // ATtiny x5
+      // Use the Tone Timer for fast PWM as phase correct not supported by this timer
+      GTCCR = (1<<PWM1B);
+ 2c8:	80 e4       	ldi	r24, 0x40	; 64
+ 2ca:	8c bd       	out	0x2c, r24	; 44
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:595
+      OCR1C = 0xFF; //Use 255 as the top to match with the others as this module doesn't have a 8bit PWM mode.
+ 2cc:	8f ef       	ldi	r24, 0xFF	; 255
+ 2ce:	8d bd       	out	0x2d, r24	; 45
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:596
+      TCCR1 = (1<<CTC1) | (1<<PWM1A) | (ToneTimer_Prescale_Index << CS10);
+ 2d0:	87 ec       	ldi	r24, 0xC7	; 199
+ 2d2:	80 bf       	out	0x30, r24	; 48
+init():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:972
+
+  // Initialize the ADC
+  #if defined( INITIALIZE_ANALOG_TO_DIGITAL_CONVERTER ) && INITIALIZE_ANALOG_TO_DIGITAL_CONVERTER
+    #if defined(ADCSRA)
+      // set a2d prescale factor
+      ADCSRA = (ADCSRA & ~((1<<ADPS2)|(1<<ADPS1)|(1<<ADPS0))) | (ADC_ARDUINO_PRESCALER << ADPS0) | (1<<ADEN);
+ 2d4:	86 b1       	in	r24, 0x06	; 6
+ 2d6:	88 77       	andi	r24, 0x78	; 120
+ 2d8:	86 68       	ori	r24, 0x86	; 134
+ 2da:	86 b9       	out	0x06, r24	; 6
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:974
+      // enable a2d conversions
+      sbi(ADCSRA, ADEN);
+ 2dc:	37 9a       	sbi	0x06, 7	; 6
+randomSeed():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/WMath.cpp:33
+}
+
+void randomSeed(unsigned int seed)
+{
+  if (seed != 0) {
+    srandom(seed);
+ 2de:	65 e3       	ldi	r22, 0x35	; 53
+ 2e0:	79 e7       	ldi	r23, 0x79	; 121
+ 2e2:	80 e0       	ldi	r24, 0x00	; 0
+ 2e4:	90 e0       	ldi	r25, 0x00	; 0
+ 2e6:	91 d2       	rcall	.+1314   	; 0x80a <srandom>
+charlie_write():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:162
+#define BITS_SECTION_B 8
+#define BITS_SECTION_C 4
+
+void charlie_write(u8 x) {
+  switch (x) {
+    case 0: set_all_pins_as_input(); break; // All LEDs off
+ 2e8:	85 df       	rcall	.-246    	; 0x1f4 <set_all_pins_as_input()>
+setup():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:580
+void setup() {
+  // Every upload the seed will be unique
+  randomSeed(ARDUINO_COMPILE_SEED);
+  all_leds_off();
+
+  clip_index = 0;//random(CLIP_COUNT);
+ 2ea:	10 92 33 01 	sts	0x0133, r1	; 0x800133 <clip_index>
+loop():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:585
+}
+
+void loop() {
+    // Setup the loop
+    LedGroup group = { 0 };
+ 2ee:	9e 01       	movw	r18, r28
+ 2f0:	2f 5f       	subi	r18, 0xFF	; 255
+ 2f2:	3f 4f       	sbci	r19, 0xFF	; 255
+ 2f4:	3f 8b       	std	Y+23, r19	; 0x17
+ 2f6:	2e 8b       	std	Y+22, r18	; 0x16
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:597
+
+      u8 frame_arr_size = current_clip.frame_data_arr.size;
+      u8 duration_arr_size = current_clip.duration_arr.size;
+      // Loop for frame count in clip
+      for(u8 i = 0; i < frame_arr_size; ++i) {
+        u8 frame_direction = ((current_clip.settings >> 4) & !bounce);
+ 2f8:	cc 24       	eor	r12, r12
+ 2fa:	c3 94       	inc	r12
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:585
+  clip_index = 0;//random(CLIP_COUNT);
+}
+
+void loop() {
+    // Setup the loop
+    LedGroup group = { 0 };
+ 2fc:	85 e1       	ldi	r24, 0x15	; 21
+ 2fe:	ae 89       	ldd	r26, Y+22	; 0x16
+ 300:	bf 89       	ldd	r27, Y+23	; 0x17
+ 302:	1d 92       	st	X+, r1
+ 304:	8a 95       	dec	r24
+ 306:	e9 f7       	brne	.-6      	; 0x302 <main+0x5c>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:586
+    LedClip current_clip = clips[clip_index];
+ 308:	80 91 33 01 	lds	r24, 0x0133	; 0x800133 <clip_index>
+ 30c:	90 e0       	ldi	r25, 0x00	; 0
+ 30e:	69 e0       	ldi	r22, 0x09	; 9
+ 310:	70 e0       	ldi	r23, 0x00	; 0
+ 312:	e4 d2       	rcall	.+1480   	; 0x8dc <__mulhi3>
+ 314:	fc 01       	movw	r30, r24
+ 316:	e0 5a       	subi	r30, 0xA0	; 160
+ 318:	ff 4f       	sbci	r31, 0xFF	; 255
+ 31a:	20 81       	ld	r18, Z
+ 31c:	31 81       	ldd	r19, Z+1	; 0x01
+ 31e:	3d 8f       	std	Y+29, r19	; 0x1d
+ 320:	2c 8f       	std	Y+28, r18	; 0x1c
+ 322:	82 81       	ldd	r24, Z+2	; 0x02
+ 324:	e3 80       	ldd	r14, Z+3	; 0x03
+ 326:	a4 81       	ldd	r26, Z+4	; 0x04
+ 328:	b5 81       	ldd	r27, Z+5	; 0x05
+ 32a:	bf 8f       	std	Y+31, r27	; 0x1f
+ 32c:	ae 8f       	std	Y+30, r26	; 0x1e
+ 32e:	d6 80       	ldd	r13, Z+6	; 0x06
+ 330:	27 81       	ldd	r18, Z+7	; 0x07
+ 332:	30 85       	ldd	r19, Z+8	; 0x08
+ 334:	39 a3       	std	Y+33, r19	; 0x21
+ 336:	28 a3       	std	Y+32, r18	; 0x20
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:588
+
+    u8 loop_count = current_clip.settings & 0x0F;
+ 338:	38 2f       	mov	r19, r24
+ 33a:	3f 70       	andi	r19, 0x0F	; 15
+ 33c:	3a a3       	std	Y+34, r19	; 0x22
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:597
+
+      u8 frame_arr_size = current_clip.frame_data_arr.size;
+      u8 duration_arr_size = current_clip.duration_arr.size;
+      // Loop for frame count in clip
+      for(u8 i = 0; i < frame_arr_size; ++i) {
+        u8 frame_direction = ((current_clip.settings >> 4) & !bounce);
+ 33e:	38 2e       	mov	r3, r24
+ 340:	32 94       	swap	r3
+ 342:	ff e0       	ldi	r31, 0x0F	; 15
+ 344:	3f 22       	and	r3, r31
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:606
+
+        // Convert section states for current frame to led group
+        led_section_states_to_led_group(frame_data_arr.section_a, frame_data_arr.section_b, frame_data_arr.section_c, &group);
+        
+        // Calculate frame duration
+        u8 duration_direction = ((current_clip.settings >> 5) & !bounce);
+ 346:	a8 2f       	mov	r26, r24
+ 348:	b0 e0       	ldi	r27, 0x00	; 0
+ 34a:	bc a3       	std	Y+36, r27	; 0x24
+ 34c:	ab a3       	std	Y+35, r26	; 0x23
+ 34e:	82 95       	swap	r24
+ 350:	86 95       	lsr	r24
+ 352:	87 70       	andi	r24, 0x07	; 7
+ 354:	8d a3       	std	Y+37, r24	; 0x25
+main():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:591
+    LedClip current_clip = clips[clip_index];
+
+    u8 loop_count = current_clip.settings & 0x0F;
+
+    // Loop for loop count
+    for(u8 l = 0; l < loop_count; ++l) {
+ 356:	f1 2c       	mov	r15, r1
+loop():
+ 358:	ba a1       	ldd	r27, Y+34	; 0x22
+ 35a:	bf 15       	cp	r27, r15
+ 35c:	09 f4       	brne	.+2      	; 0x360 <main+0xba>
+ 35e:	94 c1       	rjmp	.+808    	; 0x688 <__LOCK_REGION_LENGTH__+0x288>
+main():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:596
+
+      u8 frame_arr_size = current_clip.frame_data_arr.size;
+      u8 duration_arr_size = current_clip.duration_arr.size;
+      // Loop for frame count in clip
+      for(u8 i = 0; i < frame_arr_size; ++i) {
+ 360:	00 e0       	ldi	r16, 0x00	; 0
+ 362:	30 91 32 01 	lds	r19, 0x0132	; 0x800132 <__data_end>
+loop():
+ 366:	e0 16       	cp	r14, r16
+ 368:	09 f4       	brne	.+2      	; 0x36c <main+0xc6>
+ 36a:	7a c1       	rjmp	.+756    	; 0x660 <__LOCK_REGION_LENGTH__+0x260>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:597
+        u8 frame_direction = ((current_clip.settings >> 4) & !bounce);
+ 36c:	21 e0       	ldi	r18, 0x01	; 1
+ 36e:	31 11       	cpse	r19, r1
+ 370:	20 e0       	ldi	r18, 0x00	; 0
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:598
+        u8 frame_idx = (!frame_direction * (frame_arr_size - i)) + (frame_direction * i);
+ 372:	93 2d       	mov	r25, r3
+ 374:	92 23       	and	r25, r18
+ 376:	89 2f       	mov	r24, r25
+ 378:	8c 25       	eor	r24, r12
+ 37a:	6e 2d       	mov	r22, r14
+ 37c:	60 1b       	sub	r22, r16
+ 37e:	a5 d2       	rcall	.+1354   	; 0x8ca <__mulqi3>
+ 380:	38 2f       	mov	r19, r24
+ 382:	80 2f       	mov	r24, r16
+ 384:	69 2f       	mov	r22, r25
+ 386:	a1 d2       	rcall	.+1346   	; 0x8ca <__mulqi3>
+ 388:	83 0f       	add	r24, r19
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:600
+
+        LedFrameData frame_data_arr = current_clip.frame_data_arr.data[frame_idx];
+ 38a:	90 e0       	ldi	r25, 0x00	; 0
+ 38c:	63 e0       	ldi	r22, 0x03	; 3
+ 38e:	70 e0       	ldi	r23, 0x00	; 0
+ 390:	a5 d2       	rcall	.+1354   	; 0x8dc <__mulhi3>
+ 392:	ae 8d       	ldd	r26, Y+30	; 0x1e
+ 394:	bf 8d       	ldd	r27, Y+31	; 0x1f
+ 396:	a8 0f       	add	r26, r24
+ 398:	b9 1f       	adc	r27, r25
+ 39a:	6c 91       	ld	r22, X
+ 39c:	11 96       	adiw	r26, 0x01	; 1
+ 39e:	ec 91       	ld	r30, X
+ 3a0:	11 97       	sbiw	r26, 0x01	; 1
+ 3a2:	12 96       	adiw	r26, 0x02	; 2
+ 3a4:	ac 91       	ld	r26, X
+ 3a6:	50 e0       	ldi	r21, 0x00	; 0
+ 3a8:	40 e0       	ldi	r20, 0x00	; 0
+main():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:498
+//////////////////////////////////////////////////
+
+// LedState consist of 3 bytes which are mapped to LEDs
+// LedGroup consists of 20 u8 with indices for each led within the group. It keeps track of its size as well
+void led_section_states_to_led_group(const u8 section_a, const u8 section_b, const u8 section_c, LedGroup *arr){
+  u8 size = 0;
+ 3aa:	10 e0       	ldi	r17, 0x00	; 0
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:499
+  for(u8 i = 0; i < 8; ++i) {
+ 3ac:	80 e0       	ldi	r24, 0x00	; 0
+led_section_states_to_led_group():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:500
+      if ((section_a >> i) & 1U){
+ 3ae:	70 e0       	ldi	r23, 0x00	; 0
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:504
+        arr->arr[size] = i + 1;
+        size++;
+      }
+      if ((section_b >> i) & 1U){
+ 3b0:	6e 2e       	mov	r6, r30
+ 3b2:	71 2c       	mov	r7, r1
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:508
+        arr->arr[size] = i + 1 + 8;
+        size++;
+      }
+      if ((section_c >> i) & 1U){
+ 3b4:	b0 e0       	ldi	r27, 0x00	; 0
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:500
+// LedState consist of 3 bytes which are mapped to LEDs
+// LedGroup consists of 20 u8 with indices for each led within the group. It keeps track of its size as well
+void led_section_states_to_led_group(const u8 section_a, const u8 section_b, const u8 section_c, LedGroup *arr){
+  u8 size = 0;
+  for(u8 i = 0; i < 8; ++i) {
+      if ((section_a >> i) & 1U){
+ 3b6:	34 2f       	mov	r19, r20
+ 3b8:	91 e0       	ldi	r25, 0x01	; 1
+ 3ba:	98 0f       	add	r25, r24
+ 3bc:	5b 01       	movw	r10, r22
+ 3be:	04 2e       	mov	r0, r20
+ 3c0:	02 c0       	rjmp	.+4      	; 0x3c6 <main+0x120>
+ 3c2:	b5 94       	asr	r11
+ 3c4:	a7 94       	ror	r10
+ 3c6:	0a 94       	dec	r0
+ 3c8:	e2 f7       	brpl	.-8      	; 0x3c2 <main+0x11c>
+ 3ca:	a0 fe       	sbrs	r10, 0
+ 3cc:	0a c0       	rjmp	.+20     	; 0x3e2 <main+0x13c>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:501
+        arr->arr[size] = i + 1;
+ 3ce:	e2 e0       	ldi	r30, 0x02	; 2
+ 3d0:	ae 2e       	mov	r10, r30
+ 3d2:	b1 2c       	mov	r11, r1
+ 3d4:	ac 0e       	add	r10, r28
+ 3d6:	bd 1e       	adc	r11, r29
+ 3d8:	a1 0e       	add	r10, r17
+ 3da:	b1 1c       	adc	r11, r1
+ 3dc:	f5 01       	movw	r30, r10
+ 3de:	90 83       	st	Z, r25
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:502
+        size++;
+ 3e0:	1f 5f       	subi	r17, 0xFF	; 255
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:504
+      }
+      if ((section_b >> i) & 1U){
+ 3e2:	53 01       	movw	r10, r6
+ 3e4:	03 2e       	mov	r0, r19
+ 3e6:	02 c0       	rjmp	.+4      	; 0x3ec <main+0x146>
+ 3e8:	b5 94       	asr	r11
+ 3ea:	a7 94       	ror	r10
+ 3ec:	0a 94       	dec	r0
+ 3ee:	e2 f7       	brpl	.-8      	; 0x3e8 <main+0x142>
+ 3f0:	a0 fe       	sbrs	r10, 0
+ 3f2:	0d c0       	rjmp	.+26     	; 0x40e <__LOCK_REGION_LENGTH__+0xe>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:505
+        arr->arr[size] = i + 1 + 8;
+ 3f4:	e2 e0       	ldi	r30, 0x02	; 2
+ 3f6:	ae 2e       	mov	r10, r30
+ 3f8:	b1 2c       	mov	r11, r1
+ 3fa:	ac 0e       	add	r10, r28
+ 3fc:	bd 1e       	adc	r11, r29
+ 3fe:	a1 0e       	add	r10, r17
+ 400:	b1 1c       	adc	r11, r1
+ 402:	f9 e0       	ldi	r31, 0x09	; 9
+ 404:	9f 2e       	mov	r9, r31
+ 406:	98 0e       	add	r9, r24
+ 408:	f5 01       	movw	r30, r10
+ 40a:	90 82       	st	Z, r9
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:506
+        size++;
+ 40c:	1f 5f       	subi	r17, 0xFF	; 255
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:508
+      }
+      if ((section_c >> i) & 1U){
+ 40e:	5d 01       	movw	r10, r26
+ 410:	02 c0       	rjmp	.+4      	; 0x416 <__LOCK_REGION_LENGTH__+0x16>
+ 412:	b5 94       	asr	r11
+ 414:	a7 94       	ror	r10
+ 416:	3a 95       	dec	r19
+ 418:	e2 f7       	brpl	.-8      	; 0x412 <__LOCK_REGION_LENGTH__+0x12>
+ 41a:	a0 fe       	sbrs	r10, 0
+ 41c:	0b c0       	rjmp	.+22     	; 0x434 <__LOCK_REGION_LENGTH__+0x34>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:509
+        arr->arr[size] = i + 1 + 16;
+ 41e:	32 e0       	ldi	r19, 0x02	; 2
+ 420:	a3 2e       	mov	r10, r19
+ 422:	b1 2c       	mov	r11, r1
+ 424:	ac 0e       	add	r10, r28
+ 426:	bd 1e       	adc	r11, r29
+ 428:	a1 0e       	add	r10, r17
+ 42a:	b1 1c       	adc	r11, r1
+ 42c:	8f 5e       	subi	r24, 0xEF	; 239
+ 42e:	f5 01       	movw	r30, r10
+ 430:	80 83       	st	Z, r24
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:510
+        size++;
+ 432:	1f 5f       	subi	r17, 0xFF	; 255
+ 434:	4f 5f       	subi	r20, 0xFF	; 255
+ 436:	5f 4f       	sbci	r21, 0xFF	; 255
+ 438:	89 2f       	mov	r24, r25
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:499
+
+// LedState consist of 3 bytes which are mapped to LEDs
+// LedGroup consists of 20 u8 with indices for each led within the group. It keeps track of its size as well
+void led_section_states_to_led_group(const u8 section_a, const u8 section_b, const u8 section_c, LedGroup *arr){
+  u8 size = 0;
+  for(u8 i = 0; i < 8; ++i) {
+ 43a:	98 30       	cpi	r25, 0x08	; 8
+ 43c:	09 f0       	breq	.+2      	; 0x440 <__LOCK_REGION_LENGTH__+0x40>
+ 43e:	bb cf       	rjmp	.-138    	; 0x3b6 <main+0x110>
+loop():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:606
+
+        // Convert section states for current frame to led group
+        led_section_states_to_led_group(frame_data_arr.section_a, frame_data_arr.section_b, frame_data_arr.section_c, &group);
+        
+        // Calculate frame duration
+        u8 duration_direction = ((current_clip.settings >> 5) & !bounce);
+ 440:	fd a1       	ldd	r31, Y+37	; 0x25
+ 442:	2f 23       	and	r18, r31
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:607
+        u8 duration_idx = (!duration_direction * (duration_arr_size - i)) + (duration_direction * (i % duration_arr_size));
+ 444:	82 2f       	mov	r24, r18
+ 446:	8c 25       	eor	r24, r12
+ 448:	6d 2d       	mov	r22, r13
+ 44a:	60 1b       	sub	r22, r16
+ 44c:	3e d2       	rcall	.+1148   	; 0x8ca <__mulqi3>
+ 44e:	e8 2f       	mov	r30, r24
+ 450:	80 2f       	mov	r24, r16
+ 452:	6d 2d       	mov	r22, r13
+ 454:	54 d2       	rcall	.+1192   	; 0x8fe <__udivmodqi4>
+ 456:	89 2f       	mov	r24, r25
+ 458:	62 2f       	mov	r22, r18
+ 45a:	37 d2       	rcall	.+1134   	; 0x8ca <__mulqi3>
+ 45c:	e8 0f       	add	r30, r24
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:608
+        u16 frame_duration = get_clip_frame_duration(current_clip.duration, current_clip.duration_arr.data[duration_idx]); 
+ 45e:	28 a1       	ldd	r18, Y+32	; 0x20
+ 460:	39 a1       	ldd	r19, Y+33	; 0x21
+ 462:	2e 0f       	add	r18, r30
+ 464:	31 1d       	adc	r19, r1
+ 466:	f9 01       	movw	r30, r18
+_Z23get_clip_frame_durationjh():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:87
+} LedClip;
+
+
+// Retrieve the actual clip frame duration
+inline u16 get_clip_frame_duration(u16 duration, u8 normalized_frame_duration) {
+    return (duration * (u16)normalized_frame_duration) >> 8;
+ 468:	80 81       	ld	r24, Z
+ 46a:	90 e0       	ldi	r25, 0x00	; 0
+ 46c:	6c 8d       	ldd	r22, Y+28	; 0x1c
+ 46e:	7d 8d       	ldd	r23, Y+29	; 0x1d
+ 470:	35 d2       	rcall	.+1130   	; 0x8dc <__mulhi3>
+ 472:	9a 8f       	std	Y+26, r25	; 0x1a
+ 474:	1b 8e       	std	Y+27, r1	; 0x1b
+loop():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:611
+        u8 duration_direction = ((current_clip.settings >> 5) & !bounce);
+        u8 duration_idx = (!duration_direction * (duration_arr_size - i)) + (duration_direction * (i % duration_arr_size));
+        u16 frame_duration = get_clip_frame_duration(current_clip.duration, current_clip.duration_arr.data[duration_idx]); 
+
+        // Show led group for frame duration
+        show_led_group(&group, frame_duration);
+ 476:	8a 8d       	ldd	r24, Y+26	; 0x1a
+ 478:	9b 8d       	ldd	r25, Y+27	; 0x1b
+ 47a:	4c 01       	movw	r8, r24
+ 47c:	b1 2c       	mov	r11, r1
+ 47e:	a1 2c       	mov	r10, r1
+millis():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:167
+  }
+
+  unsigned long millis()
+  {
+    unsigned long m;
+    uint8_t oldSREG = SREG;
+ 480:	8f b7       	in	r24, 0x3f	; 63
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:171
+
+    // disable interrupts while we read millis_timer_millis or we might get an
+    // inconsistent value (e.g. in the middle of a write to millis_timer_millis)
+    cli();
+ 482:	f8 94       	cli
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:172
+    m = millis_timer_millis;
+ 484:	40 90 35 01 	lds	r4, 0x0135	; 0x800135 <millis_timer_millis>
+ 488:	50 90 36 01 	lds	r5, 0x0136	; 0x800136 <millis_timer_millis+0x1>
+ 48c:	60 90 37 01 	lds	r6, 0x0137	; 0x800137 <millis_timer_millis+0x2>
+ 490:	70 90 38 01 	lds	r7, 0x0138	; 0x800138 <millis_timer_millis+0x3>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:173
+    SREG = oldSREG;
+ 494:	8f bf       	out	0x3f, r24	; 63
+show_led_group():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:536
+
+void show_led_group(const LedGroup *ledGroup, u32 durationMs) {
+    u32 start = millis();
+    // Calculate relative delay depending on how many LEDS are on
+    u32 delayDurationMs = 3 - ((ledGroup->size - 10) / 5);
+    if (ledGroup->size) {
+ 496:	11 23       	and	r17, r17
+ 498:	09 f4       	brne	.+2      	; 0x49c <__LOCK_REGION_LENGTH__+0x9c>
+ 49a:	db c0       	rjmp	.+438    	; 0x652 <__LOCK_REGION_LENGTH__+0x252>
+millis():
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:167
+  }
+
+  unsigned long millis()
+  {
+    unsigned long m;
+    uint8_t oldSREG = SREG;
+ 49c:	2f b7       	in	r18, 0x3f	; 63
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:171
+
+    // disable interrupts while we read millis_timer_millis or we might get an
+    // inconsistent value (e.g. in the middle of a write to millis_timer_millis)
+    cli();
+ 49e:	f8 94       	cli
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:172
+    m = millis_timer_millis;
+ 4a0:	80 91 35 01 	lds	r24, 0x0135	; 0x800135 <millis_timer_millis>
+ 4a4:	90 91 36 01 	lds	r25, 0x0136	; 0x800136 <millis_timer_millis+0x1>
+ 4a8:	a0 91 37 01 	lds	r26, 0x0137	; 0x800137 <millis_timer_millis+0x2>
+ 4ac:	b0 91 38 01 	lds	r27, 0x0138	; 0x800138 <millis_timer_millis+0x3>
+/home/freeth/.arduino15/packages/ATTinyCore/hardware/avr/1.4.1/cores/tiny/wiring.c:173
+    SREG = oldSREG;
+ 4b0:	2f bf       	out	0x3f, r18	; 63
+show_led_group():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:537
+      while((millis() - start) < durationMs) {
+ 4b2:	84 19       	sub	r24, r4
+ 4b4:	95 09       	sbc	r25, r5
+ 4b6:	a6 09       	sbc	r26, r6
+ 4b8:	b7 09       	sbc	r27, r7
+ 4ba:	88 15       	cp	r24, r8
+ 4bc:	99 05       	cpc	r25, r9
+ 4be:	aa 05       	cpc	r26, r10
+ 4c0:	bb 05       	cpc	r27, r11
+ 4c2:	08 f0       	brcs	.+2      	; 0x4c6 <__LOCK_REGION_LENGTH__+0xc6>
+ 4c4:	ca c0       	rjmp	.+404    	; 0x65a <__LOCK_REGION_LENGTH__+0x25a>
+ 4c6:	de 01       	movw	r26, r28
+ 4c8:	12 96       	adiw	r26, 0x02	; 2
+ 4ca:	b9 8f       	std	Y+25, r27	; 0x19
+ 4cc:	a8 8f       	std	Y+24, r26	; 0x18
+main():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:538
+        for (u8 i = 0; i < ledGroup->size; ++i) {
+ 4ce:	21 2c       	mov	r2, r1
+show_led_group():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:539
+          led_on(ledGroup->arr[i]);
+ 4d0:	a8 8d       	ldd	r26, Y+24	; 0x18
+ 4d2:	b9 8d       	ldd	r27, Y+25	; 0x19
+ 4d4:	ed 91       	ld	r30, X+
+ 4d6:	b9 8f       	std	Y+25, r27	; 0x19
+ 4d8:	a8 8f       	std	Y+24, r26	; 0x18
+charlie_write():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:161
+#define BITS_SECTION_A 8
+#define BITS_SECTION_B 8
+#define BITS_SECTION_C 4
+
+void charlie_write(u8 x) {
+  switch (x) {
+ 4da:	e5 31       	cpi	r30, 0x15	; 21
+ 4dc:	d0 f4       	brcc	.+52     	; 0x512 <__LOCK_REGION_LENGTH__+0x112>
+ 4de:	f0 e0       	ldi	r31, 0x00	; 0
+ 4e0:	ed 58       	subi	r30, 0x8D	; 141
+ 4e2:	fd 4f       	sbci	r31, 0xFD	; 253
+ 4e4:	09 94       	ijmp
+ 4e6:	14 c0       	rjmp	.+40     	; 0x510 <__LOCK_REGION_LENGTH__+0x110>
+ 4e8:	1d c0       	rjmp	.+58     	; 0x524 <__LOCK_REGION_LENGTH__+0x124>
+ 4ea:	26 c0       	rjmp	.+76     	; 0x538 <__LOCK_REGION_LENGTH__+0x138>
+ 4ec:	2e c0       	rjmp	.+92     	; 0x54a <__LOCK_REGION_LENGTH__+0x14a>
+ 4ee:	36 c0       	rjmp	.+108    	; 0x55c <__LOCK_REGION_LENGTH__+0x15c>
+ 4f0:	3c c0       	rjmp	.+120    	; 0x56a <__LOCK_REGION_LENGTH__+0x16a>
+ 4f2:	42 c0       	rjmp	.+132    	; 0x578 <__LOCK_REGION_LENGTH__+0x178>
+ 4f4:	48 c0       	rjmp	.+144    	; 0x586 <__LOCK_REGION_LENGTH__+0x186>
+ 4f6:	50 c0       	rjmp	.+160    	; 0x598 <__LOCK_REGION_LENGTH__+0x198>
+ 4f8:	58 c0       	rjmp	.+176    	; 0x5aa <__LOCK_REGION_LENGTH__+0x1aa>
+ 4fa:	5e c0       	rjmp	.+188    	; 0x5b8 <__LOCK_REGION_LENGTH__+0x1b8>
+ 4fc:	64 c0       	rjmp	.+200    	; 0x5c6 <__LOCK_REGION_LENGTH__+0x1c6>
+ 4fe:	6a c0       	rjmp	.+212    	; 0x5d4 <__LOCK_REGION_LENGTH__+0x1d4>
+ 500:	70 c0       	rjmp	.+224    	; 0x5e2 <__LOCK_REGION_LENGTH__+0x1e2>
+ 502:	76 c0       	rjmp	.+236    	; 0x5f0 <__LOCK_REGION_LENGTH__+0x1f0>
+ 504:	7c c0       	rjmp	.+248    	; 0x5fe <__LOCK_REGION_LENGTH__+0x1fe>
+ 506:	82 c0       	rjmp	.+260    	; 0x60c <__LOCK_REGION_LENGTH__+0x20c>
+ 508:	88 c0       	rjmp	.+272    	; 0x61a <__LOCK_REGION_LENGTH__+0x21a>
+ 50a:	8e c0       	rjmp	.+284    	; 0x628 <__LOCK_REGION_LENGTH__+0x228>
+ 50c:	94 c0       	rjmp	.+296    	; 0x636 <__LOCK_REGION_LENGTH__+0x236>
+ 50e:	9a c0       	rjmp	.+308    	; 0x644 <__LOCK_REGION_LENGTH__+0x244>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:162
+    case 0: set_all_pins_as_input(); break; // All LEDs off
+ 510:	71 de       	rcall	.-798    	; 0x1f4 <set_all_pins_as_input()>
+show_led_group():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:540
+    u32 delayDurationMs = 3 - ((ledGroup->size - 10) / 5);
+    if (ledGroup->size) {
+      while((millis() - start) < durationMs) {
+        for (u8 i = 0; i < ledGroup->size; ++i) {
+          led_on(ledGroup->arr[i]);
+          delay(3);
+ 512:	63 e0       	ldi	r22, 0x03	; 3
+ 514:	70 e0       	ldi	r23, 0x00	; 0
+ 516:	80 e0       	ldi	r24, 0x00	; 0
+ 518:	90 e0       	ldi	r25, 0x00	; 0
+ 51a:	43 de       	rcall	.-890    	; 0x1a2 <delay>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:538
+    u32 start = millis();
+    // Calculate relative delay depending on how many LEDS are on
+    u32 delayDurationMs = 3 - ((ledGroup->size - 10) / 5);
+    if (ledGroup->size) {
+      while((millis() - start) < durationMs) {
+        for (u8 i = 0; i < ledGroup->size; ++i) {
+ 51c:	23 94       	inc	r2
+ 51e:	21 12       	cpse	r2, r17
+ 520:	d7 cf       	rjmp	.-82     	; 0x4d0 <__LOCK_REGION_LENGTH__+0xd0>
+ 522:	bc cf       	rjmp	.-136    	; 0x49c <__LOCK_REGION_LENGTH__+0x9c>
+charlie_write():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:165
+void charlie_write(u8 x) {
+  switch (x) {
+    case 0: set_all_pins_as_input(); break; // All LEDs off
+
+    // Section A - Left upper wing
+    case 1: CHARLIE_PINS(PB0, PB1); break;  // D2
+ 524:	67 de       	rcall	.-818    	; 0x1f4 <set_all_pins_as_input()>
+ 526:	61 e0       	ldi	r22, 0x01	; 1
+ 528:	80 e0       	ldi	r24, 0x00	; 0
+ 52a:	e4 dd       	rcall	.-1080   	; 0xf4 <pinMode>
+ 52c:	61 e0       	ldi	r22, 0x01	; 1
+ 52e:	81 e0       	ldi	r24, 0x01	; 1
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:169
+    case 2: CHARLIE_PINS(PB2, PB1); break;  // D3
+    case 3: CHARLIE_PINS(PB1, PB2); break;  // D4
+    case 4: CHARLIE_PINS(PB2, PB0); break;  // D5
+    case 5: CHARLIE_PINS(PB0, PB2); break;  // D6
+ 530:	e1 dd       	rcall	.-1086   	; 0xf4 <pinMode>
+ 532:	80 e0       	ldi	r24, 0x00	; 0
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:188
+
+    // Section C - Body and head
+    case 17: CHARLIE_PINS(PB1, PB3); break; // D10
+    case 18: CHARLIE_PINS(PB4, PB3); break; // D20
+    case 19: CHARLIE_PINS(PB1, PB0); break; // D1
+    case 20: CHARLIE_PINS(PB3, PB0); break; // D11
+ 534:	aa dd       	rcall	.-1196   	; 0x8a <digitalWrite.constprop.1>
+ 536:	ed cf       	rjmp	.-38     	; 0x512 <__LOCK_REGION_LENGTH__+0x112>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:166
+  switch (x) {
+    case 0: set_all_pins_as_input(); break; // All LEDs off
+
+    // Section A - Left upper wing
+    case 1: CHARLIE_PINS(PB0, PB1); break;  // D2
+    case 2: CHARLIE_PINS(PB2, PB1); break;  // D3
+ 538:	5d de       	rcall	.-838    	; 0x1f4 <set_all_pins_as_input()>
+ 53a:	61 e0       	ldi	r22, 0x01	; 1
+ 53c:	82 e0       	ldi	r24, 0x02	; 2
+ 53e:	da dd       	rcall	.-1100   	; 0xf4 <pinMode>
+ 540:	61 e0       	ldi	r22, 0x01	; 1
+ 542:	81 e0       	ldi	r24, 0x01	; 1
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:180
+    case 9: CHARLIE_PINS(PB0, PB3); break; // D12
+    case 10: CHARLIE_PINS(PB2, PB4); break; // D13
+    case 11: CHARLIE_PINS(PB4, PB2); break; // D14
+    case 12: CHARLIE_PINS(PB4, PB0); break; // D15
+    case 13: CHARLIE_PINS(PB0, PB4); break; // D16
+    case 14: CHARLIE_PINS(PB2, PB3); break; // D17
+ 544:	d7 dd       	rcall	.-1106   	; 0xf4 <pinMode>
+ 546:	82 e0       	ldi	r24, 0x02	; 2
+ 548:	f5 cf       	rjmp	.-22     	; 0x534 <__LOCK_REGION_LENGTH__+0x134>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:167
+    case 0: set_all_pins_as_input(); break; // All LEDs off
+
+    // Section A - Left upper wing
+    case 1: CHARLIE_PINS(PB0, PB1); break;  // D2
+    case 2: CHARLIE_PINS(PB2, PB1); break;  // D3
+    case 3: CHARLIE_PINS(PB1, PB2); break;  // D4
+ 54a:	54 de       	rcall	.-856    	; 0x1f4 <set_all_pins_as_input()>
+ 54c:	61 e0       	ldi	r22, 0x01	; 1
+ 54e:	81 e0       	ldi	r24, 0x01	; 1
+ 550:	d1 dd       	rcall	.-1118   	; 0xf4 <pinMode>
+ 552:	61 e0       	ldi	r22, 0x01	; 1
+ 554:	82 e0       	ldi	r24, 0x02	; 2
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:187
+    case 16: CHARLIE_PINS(PB3, PB4); break; // D19
+
+    // Section C - Body and head
+    case 17: CHARLIE_PINS(PB1, PB3); break; // D10
+    case 18: CHARLIE_PINS(PB4, PB3); break; // D20
+    case 19: CHARLIE_PINS(PB1, PB0); break; // D1
+ 556:	ce dd       	rcall	.-1124   	; 0xf4 <pinMode>
+ 558:	81 e0       	ldi	r24, 0x01	; 1
+ 55a:	ec cf       	rjmp	.-40     	; 0x534 <__LOCK_REGION_LENGTH__+0x134>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:168
+
+    // Section A - Left upper wing
+    case 1: CHARLIE_PINS(PB0, PB1); break;  // D2
+    case 2: CHARLIE_PINS(PB2, PB1); break;  // D3
+    case 3: CHARLIE_PINS(PB1, PB2); break;  // D4
+    case 4: CHARLIE_PINS(PB2, PB0); break;  // D5
+ 55c:	4b de       	rcall	.-874    	; 0x1f4 <set_all_pins_as_input()>
+ 55e:	61 e0       	ldi	r22, 0x01	; 1
+ 560:	82 e0       	ldi	r24, 0x02	; 2
+ 562:	c8 dd       	rcall	.-1136   	; 0xf4 <pinMode>
+ 564:	61 e0       	ldi	r22, 0x01	; 1
+ 566:	80 e0       	ldi	r24, 0x00	; 0
+ 568:	ed cf       	rjmp	.-38     	; 0x544 <__LOCK_REGION_LENGTH__+0x144>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:169
+    case 5: CHARLIE_PINS(PB0, PB2); break;  // D6
+ 56a:	44 de       	rcall	.-888    	; 0x1f4 <set_all_pins_as_input()>
+ 56c:	61 e0       	ldi	r22, 0x01	; 1
+ 56e:	80 e0       	ldi	r24, 0x00	; 0
+ 570:	c1 dd       	rcall	.-1150   	; 0xf4 <pinMode>
+ 572:	61 e0       	ldi	r22, 0x01	; 1
+ 574:	82 e0       	ldi	r24, 0x02	; 2
+ 576:	dc cf       	rjmp	.-72     	; 0x530 <__LOCK_REGION_LENGTH__+0x130>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:170
+    case 6: CHARLIE_PINS(PB1, PB4); break;  // D7
+ 578:	3d de       	rcall	.-902    	; 0x1f4 <set_all_pins_as_input()>
+ 57a:	61 e0       	ldi	r22, 0x01	; 1
+ 57c:	81 e0       	ldi	r24, 0x01	; 1
+ 57e:	ba dd       	rcall	.-1164   	; 0xf4 <pinMode>
+ 580:	61 e0       	ldi	r22, 0x01	; 1
+ 582:	84 e0       	ldi	r24, 0x04	; 4
+ 584:	e8 cf       	rjmp	.-48     	; 0x556 <__LOCK_REGION_LENGTH__+0x156>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:171
+    case 7: CHARLIE_PINS(PB4, PB1); break;  // D8
+ 586:	36 de       	rcall	.-916    	; 0x1f4 <set_all_pins_as_input()>
+ 588:	61 e0       	ldi	r22, 0x01	; 1
+ 58a:	84 e0       	ldi	r24, 0x04	; 4
+ 58c:	b3 dd       	rcall	.-1178   	; 0xf4 <pinMode>
+ 58e:	61 e0       	ldi	r22, 0x01	; 1
+ 590:	81 e0       	ldi	r24, 0x01	; 1
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:186
+    case 15: CHARLIE_PINS(PB3, PB2); break; // D18
+    case 16: CHARLIE_PINS(PB3, PB4); break; // D19
+
+    // Section C - Body and head
+    case 17: CHARLIE_PINS(PB1, PB3); break; // D10
+    case 18: CHARLIE_PINS(PB4, PB3); break; // D20
+ 592:	b0 dd       	rcall	.-1184   	; 0xf4 <pinMode>
+ 594:	84 e0       	ldi	r24, 0x04	; 4
+ 596:	ce cf       	rjmp	.-100    	; 0x534 <__LOCK_REGION_LENGTH__+0x134>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:172
+    case 3: CHARLIE_PINS(PB1, PB2); break;  // D4
+    case 4: CHARLIE_PINS(PB2, PB0); break;  // D5
+    case 5: CHARLIE_PINS(PB0, PB2); break;  // D6
+    case 6: CHARLIE_PINS(PB1, PB4); break;  // D7
+    case 7: CHARLIE_PINS(PB4, PB1); break;  // D8
+    case 8: CHARLIE_PINS(PB3, PB1); break;  // D9
+ 598:	2d de       	rcall	.-934    	; 0x1f4 <set_all_pins_as_input()>
+ 59a:	61 e0       	ldi	r22, 0x01	; 1
+ 59c:	83 e0       	ldi	r24, 0x03	; 3
+ 59e:	aa dd       	rcall	.-1196   	; 0xf4 <pinMode>
+ 5a0:	61 e0       	ldi	r22, 0x01	; 1
+ 5a2:	81 e0       	ldi	r24, 0x01	; 1
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:188
+
+    // Section C - Body and head
+    case 17: CHARLIE_PINS(PB1, PB3); break; // D10
+    case 18: CHARLIE_PINS(PB4, PB3); break; // D20
+    case 19: CHARLIE_PINS(PB1, PB0); break; // D1
+    case 20: CHARLIE_PINS(PB3, PB0); break; // D11
+ 5a4:	a7 dd       	rcall	.-1202   	; 0xf4 <pinMode>
+ 5a6:	83 e0       	ldi	r24, 0x03	; 3
+ 5a8:	c5 cf       	rjmp	.-118    	; 0x534 <__LOCK_REGION_LENGTH__+0x134>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:175
+    case 6: CHARLIE_PINS(PB1, PB4); break;  // D7
+    case 7: CHARLIE_PINS(PB4, PB1); break;  // D8
+    case 8: CHARLIE_PINS(PB3, PB1); break;  // D9
+                                            
+    // Section B - Right upper wing
+    case 9: CHARLIE_PINS(PB0, PB3); break; // D12
+ 5aa:	24 de       	rcall	.-952    	; 0x1f4 <set_all_pins_as_input()>
+ 5ac:	61 e0       	ldi	r22, 0x01	; 1
+ 5ae:	80 e0       	ldi	r24, 0x00	; 0
+ 5b0:	a1 dd       	rcall	.-1214   	; 0xf4 <pinMode>
+ 5b2:	61 e0       	ldi	r22, 0x01	; 1
+ 5b4:	83 e0       	ldi	r24, 0x03	; 3
+ 5b6:	bc cf       	rjmp	.-136    	; 0x530 <__LOCK_REGION_LENGTH__+0x130>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:176
+    case 10: CHARLIE_PINS(PB2, PB4); break; // D13
+ 5b8:	1d de       	rcall	.-966    	; 0x1f4 <set_all_pins_as_input()>
+ 5ba:	61 e0       	ldi	r22, 0x01	; 1
+ 5bc:	82 e0       	ldi	r24, 0x02	; 2
+ 5be:	9a dd       	rcall	.-1228   	; 0xf4 <pinMode>
+ 5c0:	61 e0       	ldi	r22, 0x01	; 1
+ 5c2:	84 e0       	ldi	r24, 0x04	; 4
+ 5c4:	bf cf       	rjmp	.-130    	; 0x544 <__LOCK_REGION_LENGTH__+0x144>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:177
+    case 11: CHARLIE_PINS(PB4, PB2); break; // D14
+ 5c6:	16 de       	rcall	.-980    	; 0x1f4 <set_all_pins_as_input()>
+ 5c8:	61 e0       	ldi	r22, 0x01	; 1
+ 5ca:	84 e0       	ldi	r24, 0x04	; 4
+ 5cc:	93 dd       	rcall	.-1242   	; 0xf4 <pinMode>
+ 5ce:	61 e0       	ldi	r22, 0x01	; 1
+ 5d0:	82 e0       	ldi	r24, 0x02	; 2
+ 5d2:	df cf       	rjmp	.-66     	; 0x592 <__LOCK_REGION_LENGTH__+0x192>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:178
+    case 12: CHARLIE_PINS(PB4, PB0); break; // D15
+ 5d4:	0f de       	rcall	.-994    	; 0x1f4 <set_all_pins_as_input()>
+ 5d6:	61 e0       	ldi	r22, 0x01	; 1
+ 5d8:	84 e0       	ldi	r24, 0x04	; 4
+ 5da:	8c dd       	rcall	.-1256   	; 0xf4 <pinMode>
+ 5dc:	61 e0       	ldi	r22, 0x01	; 1
+ 5de:	80 e0       	ldi	r24, 0x00	; 0
+ 5e0:	d8 cf       	rjmp	.-80     	; 0x592 <__LOCK_REGION_LENGTH__+0x192>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:179
+    case 13: CHARLIE_PINS(PB0, PB4); break; // D16
+ 5e2:	08 de       	rcall	.-1008   	; 0x1f4 <set_all_pins_as_input()>
+ 5e4:	61 e0       	ldi	r22, 0x01	; 1
+ 5e6:	80 e0       	ldi	r24, 0x00	; 0
+ 5e8:	85 dd       	rcall	.-1270   	; 0xf4 <pinMode>
+ 5ea:	61 e0       	ldi	r22, 0x01	; 1
+ 5ec:	84 e0       	ldi	r24, 0x04	; 4
+ 5ee:	a0 cf       	rjmp	.-192    	; 0x530 <__LOCK_REGION_LENGTH__+0x130>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:180
+    case 14: CHARLIE_PINS(PB2, PB3); break; // D17
+ 5f0:	01 de       	rcall	.-1022   	; 0x1f4 <set_all_pins_as_input()>
+ 5f2:	61 e0       	ldi	r22, 0x01	; 1
+ 5f4:	82 e0       	ldi	r24, 0x02	; 2
+ 5f6:	7e dd       	rcall	.-1284   	; 0xf4 <pinMode>
+ 5f8:	61 e0       	ldi	r22, 0x01	; 1
+ 5fa:	83 e0       	ldi	r24, 0x03	; 3
+ 5fc:	a3 cf       	rjmp	.-186    	; 0x544 <__LOCK_REGION_LENGTH__+0x144>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:181
+    case 15: CHARLIE_PINS(PB3, PB2); break; // D18
+ 5fe:	fa dd       	rcall	.-1036   	; 0x1f4 <set_all_pins_as_input()>
+ 600:	61 e0       	ldi	r22, 0x01	; 1
+ 602:	83 e0       	ldi	r24, 0x03	; 3
+ 604:	77 dd       	rcall	.-1298   	; 0xf4 <pinMode>
+ 606:	61 e0       	ldi	r22, 0x01	; 1
+ 608:	82 e0       	ldi	r24, 0x02	; 2
+ 60a:	cc cf       	rjmp	.-104    	; 0x5a4 <__LOCK_REGION_LENGTH__+0x1a4>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:182
+    case 16: CHARLIE_PINS(PB3, PB4); break; // D19
+ 60c:	f3 dd       	rcall	.-1050   	; 0x1f4 <set_all_pins_as_input()>
+ 60e:	61 e0       	ldi	r22, 0x01	; 1
+ 610:	83 e0       	ldi	r24, 0x03	; 3
+ 612:	70 dd       	rcall	.-1312   	; 0xf4 <pinMode>
+ 614:	61 e0       	ldi	r22, 0x01	; 1
+ 616:	84 e0       	ldi	r24, 0x04	; 4
+ 618:	c5 cf       	rjmp	.-118    	; 0x5a4 <__LOCK_REGION_LENGTH__+0x1a4>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:185
+
+    // Section C - Body and head
+    case 17: CHARLIE_PINS(PB1, PB3); break; // D10
+ 61a:	ec dd       	rcall	.-1064   	; 0x1f4 <set_all_pins_as_input()>
+ 61c:	61 e0       	ldi	r22, 0x01	; 1
+ 61e:	81 e0       	ldi	r24, 0x01	; 1
+ 620:	69 dd       	rcall	.-1326   	; 0xf4 <pinMode>
+ 622:	61 e0       	ldi	r22, 0x01	; 1
+ 624:	83 e0       	ldi	r24, 0x03	; 3
+ 626:	97 cf       	rjmp	.-210    	; 0x556 <__LOCK_REGION_LENGTH__+0x156>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:186
+    case 18: CHARLIE_PINS(PB4, PB3); break; // D20
+ 628:	e5 dd       	rcall	.-1078   	; 0x1f4 <set_all_pins_as_input()>
+ 62a:	61 e0       	ldi	r22, 0x01	; 1
+ 62c:	84 e0       	ldi	r24, 0x04	; 4
+ 62e:	62 dd       	rcall	.-1340   	; 0xf4 <pinMode>
+ 630:	61 e0       	ldi	r22, 0x01	; 1
+ 632:	83 e0       	ldi	r24, 0x03	; 3
+ 634:	ae cf       	rjmp	.-164    	; 0x592 <__LOCK_REGION_LENGTH__+0x192>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:187
+    case 19: CHARLIE_PINS(PB1, PB0); break; // D1
+ 636:	de dd       	rcall	.-1092   	; 0x1f4 <set_all_pins_as_input()>
+ 638:	61 e0       	ldi	r22, 0x01	; 1
+ 63a:	81 e0       	ldi	r24, 0x01	; 1
+ 63c:	5b dd       	rcall	.-1354   	; 0xf4 <pinMode>
+ 63e:	61 e0       	ldi	r22, 0x01	; 1
+ 640:	80 e0       	ldi	r24, 0x00	; 0
+ 642:	89 cf       	rjmp	.-238    	; 0x556 <__LOCK_REGION_LENGTH__+0x156>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:188
+    case 20: CHARLIE_PINS(PB3, PB0); break; // D11
+ 644:	d7 dd       	rcall	.-1106   	; 0x1f4 <set_all_pins_as_input()>
+ 646:	61 e0       	ldi	r22, 0x01	; 1
+ 648:	83 e0       	ldi	r24, 0x03	; 3
+ 64a:	54 dd       	rcall	.-1368   	; 0xf4 <pinMode>
+ 64c:	61 e0       	ldi	r22, 0x01	; 1
+ 64e:	80 e0       	ldi	r24, 0x00	; 0
+ 650:	a9 cf       	rjmp	.-174    	; 0x5a4 <__LOCK_REGION_LENGTH__+0x1a4>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:162
+#define BITS_SECTION_B 8
+#define BITS_SECTION_C 4
+
+void charlie_write(u8 x) {
+  switch (x) {
+    case 0: set_all_pins_as_input(); break; // All LEDs off
+ 652:	d0 dd       	rcall	.-1120   	; 0x1f4 <set_all_pins_as_input()>
+show_led_group():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:548
+        }
+      }
+    }
+    else {
+      all_leds_off();
+      delay(durationMs);
+ 654:	c5 01       	movw	r24, r10
+ 656:	b4 01       	movw	r22, r8
+ 658:	a4 dd       	rcall	.-1208   	; 0x1a2 <delay>
+charlie_write():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:162
+#define BITS_SECTION_B 8
+#define BITS_SECTION_C 4
+
+void charlie_write(u8 x) {
+  switch (x) {
+    case 0: set_all_pins_as_input(); break; // All LEDs off
+ 65a:	cc dd       	rcall	.-1128   	; 0x1f4 <set_all_pins_as_input()>
+loop():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:596
+    for(u8 l = 0; l < loop_count; ++l) {
+
+      u8 frame_arr_size = current_clip.frame_data_arr.size;
+      u8 duration_arr_size = current_clip.duration_arr.size;
+      // Loop for frame count in clip
+      for(u8 i = 0; i < frame_arr_size; ++i) {
+ 65c:	0f 5f       	subi	r16, 0xFF	; 255
+ 65e:	81 ce       	rjmp	.-766    	; 0x362 <main+0xbc>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:614
+
+        // Show led group for frame duration
+        show_led_group(&group, frame_duration);
+      }
+
+      if (current_clip.settings & BOUNCE != bounce) {
+ 660:	81 e0       	ldi	r24, 0x01	; 1
+ 662:	90 e0       	ldi	r25, 0x00	; 0
+ 664:	30 34       	cpi	r19, 0x40	; 64
+ 666:	11 f4       	brne	.+4      	; 0x66c <__LOCK_REGION_LENGTH__+0x26c>
+ 668:	90 e0       	ldi	r25, 0x00	; 0
+ 66a:	80 e0       	ldi	r24, 0x00	; 0
+ 66c:	eb a1       	ldd	r30, Y+35	; 0x23
+ 66e:	fc a1       	ldd	r31, Y+36	; 0x24
+ 670:	8e 23       	and	r24, r30
+ 672:	9f 23       	and	r25, r31
+ 674:	89 2b       	or	r24, r25
+ 676:	29 f0       	breq	.+10     	; 0x682 <__LOCK_REGION_LENGTH__+0x282>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:615
+        bounce = BOUNCE;
+ 678:	f0 e4       	ldi	r31, 0x40	; 64
+ 67a:	f0 93 32 01 	sts	0x0132, r31	; 0x800132 <__data_end>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:591
+    LedClip current_clip = clips[clip_index];
+
+    u8 loop_count = current_clip.settings & 0x0F;
+
+    // Loop for loop count
+    for(u8 l = 0; l < loop_count; ++l) {
+ 67e:	f3 94       	inc	r15
+ 680:	6b ce       	rjmp	.-810    	; 0x358 <main+0xb2>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:617
+      }
+
+      if (current_clip.settings & BOUNCE != bounce) {
+        bounce = BOUNCE;
+      } else {
+        bounce = 0;
+ 682:	10 92 32 01 	sts	0x0132, r1	; 0x800132 <__data_end>
+ 686:	fb cf       	rjmp	.-10     	; 0x67e <__LOCK_REGION_LENGTH__+0x27e>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:621
+      }
+    }
+
+    clip_index = (clip_index + 1) % CLIP_COUNT;
+ 688:	80 91 33 01 	lds	r24, 0x0133	; 0x800133 <clip_index>
+ 68c:	90 e0       	ldi	r25, 0x00	; 0
+ 68e:	01 96       	adiw	r24, 0x01	; 1
+ 690:	67 e0       	ldi	r22, 0x07	; 7
+ 692:	70 e0       	ldi	r23, 0x00	; 0
+ 694:	40 d1       	rcall	.+640    	; 0x916 <__divmodhi4>
+ 696:	80 93 33 01 	sts	0x0133, r24	; 0x800133 <clip_index>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:622
+    bounce = 0;
+ 69a:	10 92 32 01 	sts	0x0132, r1	; 0x800132 <__data_end>
+ 69e:	2e ce       	rjmp	.-932    	; 0x2fc <main+0x56>
+
+000006a0 <_GLOBAL__sub_I__Z13charlie_writeh>:
+_GLOBAL__sub_I__Z13charlie_writeh():
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:570
+
+  clip_outer_to_inner,
+  clip_flash,
+  clip_inner_to_outer,
+ 
+};
+ 6a0:	89 e0       	ldi	r24, 0x09	; 9
+ 6a2:	e9 e2       	ldi	r30, 0x29	; 41
+ 6a4:	f1 e0       	ldi	r31, 0x01	; 1
+ 6a6:	a2 e7       	ldi	r26, 0x72	; 114
+ 6a8:	b0 e0       	ldi	r27, 0x00	; 0
+ 6aa:	01 90       	ld	r0, Z+
+ 6ac:	0d 92       	st	X+, r0
+ 6ae:	8a 95       	dec	r24
+ 6b0:	e1 f7       	brne	.-8      	; 0x6aa <_GLOBAL__sub_I__Z13charlie_writeh+0xa>
+ 6b2:	89 e0       	ldi	r24, 0x09	; 9
+ 6b4:	e0 e2       	ldi	r30, 0x20	; 32
+ 6b6:	f1 e0       	ldi	r31, 0x01	; 1
+ 6b8:	ab e7       	ldi	r26, 0x7B	; 123
+ 6ba:	b0 e0       	ldi	r27, 0x00	; 0
+ 6bc:	01 90       	ld	r0, Z+
+ 6be:	0d 92       	st	X+, r0
+ 6c0:	8a 95       	dec	r24
+ 6c2:	e1 f7       	brne	.-8      	; 0x6bc <_GLOBAL__sub_I__Z13charlie_writeh+0x1c>
+ 6c4:	89 e0       	ldi	r24, 0x09	; 9
+ 6c6:	e7 e1       	ldi	r30, 0x17	; 23
+ 6c8:	f1 e0       	ldi	r31, 0x01	; 1
+ 6ca:	a4 e8       	ldi	r26, 0x84	; 132
+ 6cc:	b0 e0       	ldi	r27, 0x00	; 0
+ 6ce:	01 90       	ld	r0, Z+
+ 6d0:	0d 92       	st	X+, r0
+ 6d2:	8a 95       	dec	r24
+ 6d4:	e1 f7       	brne	.-8      	; 0x6ce <_GLOBAL__sub_I__Z13charlie_writeh+0x2e>
+/home/freeth/Projects/Embedded/Arduino/ReneDeBoer/electronica_bouwpakketten/electronica_bouwpakketten.ino:623
+      }
+    }
+
+    clip_index = (clip_index + 1) % CLIP_COUNT;
+    bounce = 0;
+}
+ 6d6:	08 95       	ret
+
+000006d8 <random_r>:
+random_r():
+ 6d8:	8f 92       	push	r8
+ 6da:	9f 92       	push	r9
+ 6dc:	af 92       	push	r10
+ 6de:	bf 92       	push	r11
+ 6e0:	cf 92       	push	r12
+ 6e2:	df 92       	push	r13
+ 6e4:	ef 92       	push	r14
+ 6e6:	ff 92       	push	r15
+ 6e8:	cf 93       	push	r28
+ 6ea:	df 93       	push	r29
+ 6ec:	ec 01       	movw	r28, r24
+ 6ee:	68 81       	ld	r22, Y
+ 6f0:	79 81       	ldd	r23, Y+1	; 0x01
+ 6f2:	8a 81       	ldd	r24, Y+2	; 0x02
+ 6f4:	9b 81       	ldd	r25, Y+3	; 0x03
+ 6f6:	61 15       	cp	r22, r1
+ 6f8:	71 05       	cpc	r23, r1
+ 6fa:	81 05       	cpc	r24, r1
+ 6fc:	91 05       	cpc	r25, r1
+ 6fe:	21 f4       	brne	.+8      	; 0x708 <random_r+0x30>
+ 700:	64 e2       	ldi	r22, 0x24	; 36
+ 702:	79 ed       	ldi	r23, 0xD9	; 217
+ 704:	8b e5       	ldi	r24, 0x5B	; 91
+ 706:	97 e0       	ldi	r25, 0x07	; 7
+ 708:	2d e1       	ldi	r18, 0x1D	; 29
+ 70a:	33 ef       	ldi	r19, 0xF3	; 243
+ 70c:	41 e0       	ldi	r20, 0x01	; 1
+ 70e:	50 e0       	ldi	r21, 0x00	; 0
+ 710:	9e d0       	rcall	.+316    	; 0x84e <__divmodsi4>
+ 712:	49 01       	movw	r8, r18
+ 714:	5a 01       	movw	r10, r20
+ 716:	27 ea       	ldi	r18, 0xA7	; 167
+ 718:	31 e4       	ldi	r19, 0x41	; 65
+ 71a:	40 e0       	ldi	r20, 0x00	; 0
+ 71c:	50 e0       	ldi	r21, 0x00	; 0
+ 71e:	7e d0       	rcall	.+252    	; 0x81c <__mulsi3>
+ 720:	6b 01       	movw	r12, r22
+ 722:	7c 01       	movw	r14, r24
+ 724:	2c ee       	ldi	r18, 0xEC	; 236
+ 726:	34 ef       	ldi	r19, 0xF4	; 244
+ 728:	4f ef       	ldi	r20, 0xFF	; 255
+ 72a:	5f ef       	ldi	r21, 0xFF	; 255
+ 72c:	c5 01       	movw	r24, r10
+ 72e:	b4 01       	movw	r22, r8
+ 730:	75 d0       	rcall	.+234    	; 0x81c <__mulsi3>
+ 732:	c6 0e       	add	r12, r22
+ 734:	d7 1e       	adc	r13, r23
+ 736:	e8 1e       	adc	r14, r24
+ 738:	f9 1e       	adc	r15, r25
+ 73a:	f7 fe       	sbrs	r15, 7
+ 73c:	06 c0       	rjmp	.+12     	; 0x74a <random_r+0x72>
+ 73e:	81 e0       	ldi	r24, 0x01	; 1
+ 740:	c8 1a       	sub	r12, r24
+ 742:	d1 08       	sbc	r13, r1
+ 744:	e1 08       	sbc	r14, r1
+ 746:	80 e8       	ldi	r24, 0x80	; 128
+ 748:	f8 0a       	sbc	r15, r24
+ 74a:	c8 82       	st	Y, r12
+ 74c:	d9 82       	std	Y+1, r13	; 0x01
+ 74e:	ea 82       	std	Y+2, r14	; 0x02
+ 750:	fb 82       	std	Y+3, r15	; 0x03
+ 752:	c7 01       	movw	r24, r14
+ 754:	b6 01       	movw	r22, r12
+ 756:	9f 77       	andi	r25, 0x7F	; 127
+ 758:	df 91       	pop	r29
+ 75a:	cf 91       	pop	r28
+ 75c:	ff 90       	pop	r15
+ 75e:	ef 90       	pop	r14
+ 760:	df 90       	pop	r13
+ 762:	cf 90       	pop	r12
+ 764:	bf 90       	pop	r11
+ 766:	af 90       	pop	r10
+ 768:	9f 90       	pop	r9
+ 76a:	8f 90       	pop	r8
+ 76c:	08 95       	ret
+
+0000076e <random>:
+random():
+ 76e:	8f 92       	push	r8
+ 770:	9f 92       	push	r9
+ 772:	af 92       	push	r10
+ 774:	bf 92       	push	r11
+ 776:	cf 92       	push	r12
+ 778:	df 92       	push	r13
+ 77a:	ef 92       	push	r14
+ 77c:	ff 92       	push	r15
+ 77e:	60 91 9f 00 	lds	r22, 0x009F	; 0x80009f <next>
+ 782:	70 91 a0 00 	lds	r23, 0x00A0	; 0x8000a0 <next+0x1>
+ 786:	80 91 a1 00 	lds	r24, 0x00A1	; 0x8000a1 <next+0x2>
+ 78a:	90 91 a2 00 	lds	r25, 0x00A2	; 0x8000a2 <next+0x3>
+ 78e:	61 15       	cp	r22, r1
+ 790:	71 05       	cpc	r23, r1
+ 792:	81 05       	cpc	r24, r1
+ 794:	91 05       	cpc	r25, r1
+ 796:	21 f4       	brne	.+8      	; 0x7a0 <random+0x32>
+ 798:	64 e2       	ldi	r22, 0x24	; 36
+ 79a:	79 ed       	ldi	r23, 0xD9	; 217
+ 79c:	8b e5       	ldi	r24, 0x5B	; 91
+ 79e:	97 e0       	ldi	r25, 0x07	; 7
+ 7a0:	2d e1       	ldi	r18, 0x1D	; 29
+ 7a2:	33 ef       	ldi	r19, 0xF3	; 243
+ 7a4:	41 e0       	ldi	r20, 0x01	; 1
+ 7a6:	50 e0       	ldi	r21, 0x00	; 0
+ 7a8:	52 d0       	rcall	.+164    	; 0x84e <__divmodsi4>
+ 7aa:	49 01       	movw	r8, r18
+ 7ac:	5a 01       	movw	r10, r20
+ 7ae:	27 ea       	ldi	r18, 0xA7	; 167
+ 7b0:	31 e4       	ldi	r19, 0x41	; 65
+ 7b2:	40 e0       	ldi	r20, 0x00	; 0
+ 7b4:	50 e0       	ldi	r21, 0x00	; 0
+ 7b6:	32 d0       	rcall	.+100    	; 0x81c <__mulsi3>
+ 7b8:	6b 01       	movw	r12, r22
+ 7ba:	7c 01       	movw	r14, r24
+ 7bc:	2c ee       	ldi	r18, 0xEC	; 236
+ 7be:	34 ef       	ldi	r19, 0xF4	; 244
+ 7c0:	4f ef       	ldi	r20, 0xFF	; 255
+ 7c2:	5f ef       	ldi	r21, 0xFF	; 255
+ 7c4:	c5 01       	movw	r24, r10
+ 7c6:	b4 01       	movw	r22, r8
+ 7c8:	29 d0       	rcall	.+82     	; 0x81c <__mulsi3>
+ 7ca:	c6 0e       	add	r12, r22
+ 7cc:	d7 1e       	adc	r13, r23
+ 7ce:	e8 1e       	adc	r14, r24
+ 7d0:	f9 1e       	adc	r15, r25
+ 7d2:	f7 fe       	sbrs	r15, 7
+ 7d4:	06 c0       	rjmp	.+12     	; 0x7e2 <random+0x74>
+ 7d6:	81 e0       	ldi	r24, 0x01	; 1
+ 7d8:	c8 1a       	sub	r12, r24
+ 7da:	d1 08       	sbc	r13, r1
+ 7dc:	e1 08       	sbc	r14, r1
+ 7de:	80 e8       	ldi	r24, 0x80	; 128
+ 7e0:	f8 0a       	sbc	r15, r24
+ 7e2:	c0 92 9f 00 	sts	0x009F, r12	; 0x80009f <next>
+ 7e6:	d0 92 a0 00 	sts	0x00A0, r13	; 0x8000a0 <next+0x1>
+ 7ea:	e0 92 a1 00 	sts	0x00A1, r14	; 0x8000a1 <next+0x2>
+ 7ee:	f0 92 a2 00 	sts	0x00A2, r15	; 0x8000a2 <next+0x3>
+ 7f2:	c7 01       	movw	r24, r14
+ 7f4:	b6 01       	movw	r22, r12
+ 7f6:	9f 77       	andi	r25, 0x7F	; 127
+ 7f8:	ff 90       	pop	r15
+ 7fa:	ef 90       	pop	r14
+ 7fc:	df 90       	pop	r13
+ 7fe:	cf 90       	pop	r12
+ 800:	bf 90       	pop	r11
+ 802:	af 90       	pop	r10
+ 804:	9f 90       	pop	r9
+ 806:	8f 90       	pop	r8
+ 808:	08 95       	ret
+
+0000080a <srandom>:
+srandom():
+ 80a:	60 93 9f 00 	sts	0x009F, r22	; 0x80009f <next>
+ 80e:	70 93 a0 00 	sts	0x00A0, r23	; 0x8000a0 <next+0x1>
+ 812:	80 93 a1 00 	sts	0x00A1, r24	; 0x8000a1 <next+0x2>
+ 816:	90 93 a2 00 	sts	0x00A2, r25	; 0x8000a2 <next+0x3>
+ 81a:	08 95       	ret
+
+0000081c <__mulsi3>:
+__mulsi3():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:445
+ 81c:	ee 27       	eor	r30, r30
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:446
+ 81e:	ff 27       	eor	r31, r31
+
+00000820 <__mulsi3_helper>:
+__mulsi3_helper():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:451
+ 820:	aa 27       	eor	r26, r26
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:452
+ 822:	bb 27       	eor	r27, r27
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:453
+ 824:	08 c0       	rjmp	.+16     	; 0x836 <__mulsi3_helper+0x16>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:457
+ 826:	a2 0f       	add	r26, r18
+ 828:	b3 1f       	adc	r27, r19
+ 82a:	e4 1f       	adc	r30, r20
+ 82c:	f5 1f       	adc	r31, r21
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:460
+ 82e:	22 0f       	add	r18, r18
+ 830:	33 1f       	adc	r19, r19
+ 832:	44 1f       	adc	r20, r20
+ 834:	55 1f       	adc	r21, r21
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:463
+ 836:	96 95       	lsr	r25
+ 838:	87 95       	ror	r24
+ 83a:	77 95       	ror	r23
+ 83c:	67 95       	ror	r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:465
+ 83e:	98 f3       	brcs	.-26     	; 0x826 <__mulsi3_helper+0x6>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:467
+ 840:	70 40       	sbci	r23, 0x00	; 0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:468
+ 842:	a9 f7       	brne	.-22     	; 0x82e <__mulsi3_helper+0xe>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:469
+ 844:	00 97       	sbiw	r24, 0x00	; 0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:470
+ 846:	99 f7       	brne	.-26     	; 0x82e <__mulsi3_helper+0xe>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:473
+ 848:	bd 01       	movw	r22, r26
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:474
+ 84a:	cf 01       	movw	r24, r30
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:480
+ 84c:	08 95       	ret
+
+0000084e <__divmodsi4>:
+__divmodsi4():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1686
+ 84e:	05 2e       	mov	r0, r21
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1687
+ 850:	97 fb       	bst	r25, 7
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1688
+ 852:	16 f4       	brtc	.+4      	; 0x858 <__divmodsi4+0xa>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1689
+ 854:	00 94       	com	r0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1690
+ 856:	0f d0       	rcall	.+30     	; 0x876 <__negsi2>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1692
+ 858:	57 fd       	sbrc	r21, 7
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1693
+ 85a:	05 d0       	rcall	.+10     	; 0x866 <__divmodsi4_neg2>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1694
+ 85c:	14 d0       	rcall	.+40     	; 0x886 <__udivmodsi4>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1695
+ 85e:	07 fc       	sbrc	r0, 7
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1696
+ 860:	02 d0       	rcall	.+4      	; 0x866 <__divmodsi4_neg2>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1697
+ 862:	46 f4       	brtc	.+16     	; 0x874 <__divmodsi4_exit>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1698
+ 864:	08 c0       	rjmp	.+16     	; 0x876 <__negsi2>
+
+00000866 <__divmodsi4_neg2>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1701
+ 866:	50 95       	com	r21
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1702
+ 868:	40 95       	com	r20
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1703
+ 86a:	30 95       	com	r19
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1704
+ 86c:	21 95       	neg	r18
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1705
+ 86e:	3f 4f       	sbci	r19, 0xFF	; 255
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1706
+ 870:	4f 4f       	sbci	r20, 0xFF	; 255
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1707
+ 872:	5f 4f       	sbci	r21, 0xFF	; 255
+
+00000874 <__divmodsi4_exit>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1709
+ 874:	08 95       	ret
+
+00000876 <__negsi2>:
+__negsi2():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1718
+ 876:	90 95       	com	r25
+ 878:	80 95       	com	r24
+ 87a:	70 95       	com	r23
+ 87c:	61 95       	neg	r22
+ 87e:	7f 4f       	sbci	r23, 0xFF	; 255
+ 880:	8f 4f       	sbci	r24, 0xFF	; 255
+ 882:	9f 4f       	sbci	r25, 0xFF	; 255
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1719
+ 884:	08 95       	ret
+
+00000886 <__udivmodsi4>:
+__udivmodsi4():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1638
+ 886:	a1 e2       	ldi	r26, 0x21	; 33
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1639
+ 888:	1a 2e       	mov	r1, r26
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1640
+ 88a:	aa 1b       	sub	r26, r26
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1641
+ 88c:	bb 1b       	sub	r27, r27
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1642
+ 88e:	fd 01       	movw	r30, r26
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1644
+ 890:	0d c0       	rjmp	.+26     	; 0x8ac <__udivmodsi4_ep>
+
+00000892 <__udivmodsi4_loop>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1646
+ 892:	aa 1f       	adc	r26, r26
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1647
+ 894:	bb 1f       	adc	r27, r27
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1648
+ 896:	ee 1f       	adc	r30, r30
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1649
+ 898:	ff 1f       	adc	r31, r31
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1650
+ 89a:	a2 17       	cp	r26, r18
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1651
+ 89c:	b3 07       	cpc	r27, r19
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1652
+ 89e:	e4 07       	cpc	r30, r20
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1653
+ 8a0:	f5 07       	cpc	r31, r21
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1654
+ 8a2:	20 f0       	brcs	.+8      	; 0x8ac <__udivmodsi4_ep>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1655
+ 8a4:	a2 1b       	sub	r26, r18
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1656
+ 8a6:	b3 0b       	sbc	r27, r19
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1657
+ 8a8:	e4 0b       	sbc	r30, r20
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1658
+ 8aa:	f5 0b       	sbc	r31, r21
+
+000008ac <__udivmodsi4_ep>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1660
+ 8ac:	66 1f       	adc	r22, r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1661
+ 8ae:	77 1f       	adc	r23, r23
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1662
+ 8b0:	88 1f       	adc	r24, r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1663
+ 8b2:	99 1f       	adc	r25, r25
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1664
+ 8b4:	1a 94       	dec	r1
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1665
+ 8b6:	69 f7       	brne	.-38     	; 0x892 <__udivmodsi4_loop>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1667
+ 8b8:	60 95       	com	r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1668
+ 8ba:	70 95       	com	r23
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1669
+ 8bc:	80 95       	com	r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1670
+ 8be:	90 95       	com	r25
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1672
+ 8c0:	9b 01       	movw	r18, r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1674
+ 8c2:	ac 01       	movw	r20, r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1676
+ 8c4:	bd 01       	movw	r22, r26
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1678
+ 8c6:	cf 01       	movw	r24, r30
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1680
+ 8c8:	08 95       	ret
+
+000008ca <__mulqi3>:
+__mulqi3():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:224
+ 8ca:	00 24       	eor	r0, r0
+
+000008cc <__mulqi3_loop>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:226
+ 8cc:	80 fd       	sbrc	r24, 0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:227
+ 8ce:	06 0e       	add	r0, r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:228
+ 8d0:	66 0f       	add	r22, r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:229
+ 8d2:	11 f0       	breq	.+4      	; 0x8d8 <__mulqi3_exit>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:230
+ 8d4:	86 95       	lsr	r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:231
+ 8d6:	d1 f7       	brne	.-12     	; 0x8cc <__mulqi3_loop>
+
+000008d8 <__mulqi3_exit>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:233
+ 8d8:	80 2d       	mov	r24, r0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:234
+ 8da:	08 95       	ret
+
+000008dc <__mulhi3>:
+__mulhi3():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:312
+ 8dc:	00 24       	eor	r0, r0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:313
+ 8de:	55 27       	eor	r21, r21
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:314
+ 8e0:	04 c0       	rjmp	.+8      	; 0x8ea <__mulhi3+0xe>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:317
+ 8e2:	08 0e       	add	r0, r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:318
+ 8e4:	59 1f       	adc	r21, r25
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:320
+ 8e6:	88 0f       	add	r24, r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:321
+ 8e8:	99 1f       	adc	r25, r25
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:324
+ 8ea:	00 97       	sbiw	r24, 0x00	; 0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:325
+ 8ec:	29 f0       	breq	.+10     	; 0x8f8 <__mulhi3+0x1c>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:328
+ 8ee:	76 95       	lsr	r23
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:329
+ 8f0:	67 95       	ror	r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:331
+ 8f2:	b8 f3       	brcs	.-18     	; 0x8e2 <__mulhi3+0x6>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:335
+ 8f4:	71 05       	cpc	r23, r1
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:337
+ 8f6:	b9 f7       	brne	.-18     	; 0x8e6 <__mulhi3+0xa>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:340
+ 8f8:	80 2d       	mov	r24, r0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:341
+ 8fa:	95 2f       	mov	r25, r21
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:342
+ 8fc:	08 95       	ret
+
+000008fe <__udivmodqi4>:
+__udivmodqi4():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1346
+ 8fe:	99 1b       	sub	r25, r25
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1347
+ 900:	79 e0       	ldi	r23, 0x09	; 9
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1348
+ 902:	04 c0       	rjmp	.+8      	; 0x90c <__udivmodqi4_ep>
+
+00000904 <__udivmodqi4_loop>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1350
+ 904:	99 1f       	adc	r25, r25
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1351
+ 906:	96 17       	cp	r25, r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1352
+ 908:	08 f0       	brcs	.+2      	; 0x90c <__udivmodqi4_ep>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1353
+ 90a:	96 1b       	sub	r25, r22
+
+0000090c <__udivmodqi4_ep>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1355
+ 90c:	88 1f       	adc	r24, r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1356
+ 90e:	7a 95       	dec	r23
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1357
+ 910:	c9 f7       	brne	.-14     	; 0x904 <__udivmodqi4_loop>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1358
+ 912:	80 95       	com	r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1360
+ 914:	08 95       	ret
+
+00000916 <__divmodhi4>:
+__divmodhi4():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1440
+ 916:	97 fb       	bst	r25, 7
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1441
+ 918:	07 2e       	mov	r0, r23
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1442
+ 91a:	16 f4       	brtc	.+4      	; 0x920 <__divmodhi4+0xa>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1443
+ 91c:	00 94       	com	r0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1444
+ 91e:	06 d0       	rcall	.+12     	; 0x92c <__divmodhi4_neg1>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1446
+ 920:	77 fd       	sbrc	r23, 7
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1447
+ 922:	08 d0       	rcall	.+16     	; 0x934 <__divmodhi4_neg2>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1448
+ 924:	0b d0       	rcall	.+22     	; 0x93c <__udivmodhi4>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1449
+ 926:	07 fc       	sbrc	r0, 7
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1450
+ 928:	05 d0       	rcall	.+10     	; 0x934 <__divmodhi4_neg2>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1451
+ 92a:	3e f4       	brtc	.+14     	; 0x93a <__divmodhi4_exit>
+
+0000092c <__divmodhi4_neg1>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1454
+ 92c:	90 95       	com	r25
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1455
+ 92e:	81 95       	neg	r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1456
+ 930:	9f 4f       	sbci	r25, 0xFF	; 255
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1457
+ 932:	08 95       	ret
+
+00000934 <__divmodhi4_neg2>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1460
+ 934:	70 95       	com	r23
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1461
+ 936:	61 95       	neg	r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1462
+ 938:	7f 4f       	sbci	r23, 0xFF	; 255
+
+0000093a <__divmodhi4_exit>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1464
+ 93a:	08 95       	ret
+
+0000093c <__udivmodhi4>:
+__udivmodhi4():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1408
+ 93c:	aa 1b       	sub	r26, r26
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1409
+ 93e:	bb 1b       	sub	r27, r27
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1410
+ 940:	51 e1       	ldi	r21, 0x11	; 17
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1411
+ 942:	07 c0       	rjmp	.+14     	; 0x952 <__udivmodhi4_ep>
+
+00000944 <__udivmodhi4_loop>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1413
+ 944:	aa 1f       	adc	r26, r26
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1414
+ 946:	bb 1f       	adc	r27, r27
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1415
+ 948:	a6 17       	cp	r26, r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1416
+ 94a:	b7 07       	cpc	r27, r23
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1417
+ 94c:	10 f0       	brcs	.+4      	; 0x952 <__udivmodhi4_ep>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1418
+ 94e:	a6 1b       	sub	r26, r22
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1419
+ 950:	b7 0b       	sbc	r27, r23
+
+00000952 <__udivmodhi4_ep>:
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1421
+ 952:	88 1f       	adc	r24, r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1422
+ 954:	99 1f       	adc	r25, r25
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1423
+ 956:	5a 95       	dec	r21
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1424
+ 958:	a9 f7       	brne	.-22     	; 0x944 <__udivmodhi4_loop>
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1425
+ 95a:	80 95       	com	r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1426
+ 95c:	90 95       	com	r25
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1428
+ 95e:	bc 01       	movw	r22, r24
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1430
+ 960:	cd 01       	movw	r24, r26
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:1432
+ 962:	08 95       	ret
+
+00000964 <__tablejump2__>:
+__tablejump2__():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2296
+ 964:	ee 0f       	add	r30, r30
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2297
+ 966:	ff 1f       	adc	r31, r31
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2328
+ 968:	05 90       	lpm	r0, Z+
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2329
+ 96a:	f4 91       	lpm	r31, Z
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2330
+ 96c:	e0 2d       	mov	r30, r0
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2331
+ 96e:	09 94       	ijmp
+
+00000970 <_exit>:
+exit():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2278
+ 970:	f8 94       	cli
+
+00000972 <__stop_program>:
+__stop_program():
+/home/jenkins/workspace/avr-gcc-staging/label/debian7-x86_64/gcc-build/avr/avr25/libgcc/../../../../gcc/libgcc/config/avr/lib1funcs.S:2280
+ 972:	ff cf       	rjmp	.-2      	; 0x972 <__stop_program>
